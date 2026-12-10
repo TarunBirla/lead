@@ -6,9 +6,10 @@
     <meta name="robots" content="noindex, nofollow">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'Rova — Weekly Review & Approval Dashboard')</title>
-    <link rel="icon" type="image/svg+xml" href="{{ asset('assets/images/icons/nexteck-mark.svg') }}">
-    <link rel="alternate icon" href="{{ asset('favicon.ico') }}">
-    <link rel="apple-touch-icon" href="{{ asset('assets/images/icons/nexteck-mark.svg') }}">
+    <link rel="icon" type="image/svg+xml" href="{{ asset('assets/images/icons/rova-mark.svg') }}?v=2">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('favicon-32x32.png') }}?v=2">
+    <link rel="shortcut icon" href="{{ asset('favicon.ico') }}?v=2">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('apple-touch-icon.png') }}?v=2">
     <meta name="theme-color" content="#780026">
     @include('partials.tailwind-config')
     <link href="{{ asset('assets/css/nexteck.css') }}" rel="stylesheet">
