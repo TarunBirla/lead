@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 330" fill="none" role="img" aria-label="Visual comparison of SEO, AEO and GEO search visibility">
+  <rect x="6" y="6" width="1028" height="318" rx="22" fill="#F5F8FC" stroke="#E5EAF2" stroke-width="1.5"/>
+
+  <!-- Column 1: SEO -->
+  <rect x="28" y="28" width="312" height="274" rx="18" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <rect x="48" y="48" width="76" height="26" rx="13" fill="#EAF2FF"/>
+  <text x="86" y="65" text-anchor="middle" fill="#2563EB" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700">SEO</text>
+  <text x="48" y="100" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Google Search Results</text>
+  <text x="48" y="122" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="12">When a buyer types a service</text>
+  <text x="48" y="138" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="12">search into Google or Bing</text>
+  <rect x="48" y="158" width="272" height="120" rx="12" fill="#F8FAFC" stroke="#E5EAF2"/>
+  <rect x="64" y="174" width="140" height="10" rx="5" fill="#2563EB"/>
+  <rect x="64" y="192" width="220" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="64" y="206" width="190" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="64" y="232" width="120" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="64" y="246" width="200" height="8" rx="4" fill="#E2E8F0"/>
+
+  <!-- Column 2: AEO -->
+  <rect x="364" y="28" width="312" height="274" rx="18" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <rect x="384" y="48" width="76" height="26" rx="13" fill="#EEF2FF"/>
+  <text x="422" y="65" text-anchor="middle" fill="#5B5CEB" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700">AEO</text>
+  <text x="384" y="100" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Direct Answer Boxes</text>
+  <text x="384" y="122" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="12">Clear 40–60 word answers shown</text>
+  <text x="384" y="138" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="12">directly above search links</text>
+  <rect x="384" y="158" width="272" height="120" rx="12" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <text x="400" y="182" fill="#5B5CEB" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">FEATURED ANSWER</text>
+  <rect x="400" y="194" width="236" height="9" rx="4.5" fill="#14233B" opacity="0.75"/>
+  <rect x="400" y="210" width="220" height="8" rx="4" fill="#66758A" opacity="0.5"/>
+  <rect x="400" y="224" width="180" height="8" rx="4" fill="#66758A" opacity="0.5"/>
+  <rect x="400" y="246" width="110" height="14" rx="7" fill="#5B5CEB"/>
+
+  <!-- Column 3: GEO -->
+  <rect x="700" y="28" width="312" height="274" rx="18" fill="#102A56"/>
+  <rect x="720" y="48" width="76" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+  <text x="758" y="65" text-anchor="middle" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700">GEO</text>
+  <text x="720" y="100" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">AI Assistant Answers</text>
+  <text x="720" y="122" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="12">Structured pages &amp; facts that AI</text>
+  <text x="720" y="138" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="12">assistants can understand &amp; cite</text>
+  <rect x="720" y="158" width="272" height="120" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)"/>
+  <circle cx="744" cy="182" r="8" fill="#60A5FA"/>
+  <text x="760" y="186" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">AI Summary &amp; Source Link</text>
+  <rect x="736" y="202" width="236" height="8" rx="4" fill="#E2E8F0" opacity="0.8"/>
+  <rect x="736" y="216" width="212" height="8" rx="4" fill="#CBD5E1" opacity="0.6"/>
+  <rect x="736" y="240" width="132" height="22" rx="11" fill="#2563EB"/>
+  <text x="802" y="255" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600">Cited Trusted Source</text>
+</svg>

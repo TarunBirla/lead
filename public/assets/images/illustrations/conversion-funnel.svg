@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" fill="none" role="img" aria-label="7-stage Lead Conversion Funnel: Visitor to Customer">
+  <rect x="6" y="6" width="908" height="378" rx="24" fill="#F5F8FC" stroke="#E5EAF2" stroke-width="1.5"/>
+
+  <!-- Progressive Funnel Bars -->
+  <rect x="50"  y="26"  width="820" height="42" rx="12" fill="#EAF2FF" stroke="#BFDBFE"/>
+  <text x="72"  y="52" fill="#102A56" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="700">1. Visitor</text>
+  <text x="846" y="52" text-anchor="end" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="12">Arrives from email, LinkedIn, Instagram, or search</text>
+
+  <rect x="85"  y="76"  width="750" height="42" rx="12" fill="#DCEBFF" stroke="#93C5FD"/>
+  <text x="107" y="102" fill="#102A56" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="700">2. Interest</text>
+  <text x="812" y="102" text-anchor="end" fill="#1E3A8A" font-family="Inter, Arial, sans-serif" font-size="12">Reads plain-English value &amp; sees how the audit helps</text>
+
+  <rect x="125" y="126" width="670" height="42" rx="12" fill="#BFDBFE" stroke="#60A5FA"/>
+  <text x="147" y="152" fill="#102A56" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="700">3. Enquiry</text>
+  <text x="772" y="152" text-anchor="end" fill="#102A56" font-family="Inter, Arial, sans-serif" font-size="12">Completes the short Technology Audit or Contact form</text>
+
+  <rect x="165" y="176" width="590" height="42" rx="12" fill="#60A5FA"/>
+  <text x="187" y="202" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="700">4. Qualification</text>
+  <text x="732" y="202" text-anchor="end" fill="#EFF6FF" font-family="Inter, Arial, sans-serif" font-size="12">Team size, industry &amp; core challenge reviewed quickly</text>
+
+  <rect x="205" y="226" width="510" height="42" rx="12" fill="#3B82F6"/>
+  <text x="227" y="252" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="700">5. Discovery Call</text>
+  <text x="692" y="252" text-anchor="end" fill="#EFF6FF" font-family="Inter, Arial, sans-serif" font-size="12">Focused 30-minute conversation on bottlenecks &amp; ROI</text>
+
+  <rect x="245" y="276" width="430" height="42" rx="12" fill="#2563EB"/>
+  <text x="267" y="302" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="700">6. Proposal</text>
+  <text x="652" y="302" text-anchor="end" fill="#DBEAFE" font-family="Inter, Arial, sans-serif" font-size="12">Clear fixed-scope next step within 24 hours</text>
+
+  <rect x="285" y="326" width="350" height="42" rx="12" fill="#102A56"/>
+  <text x="307" y="352" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">7. Customer</text>
+  <text x="612" y="352" text-anchor="end" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="12">Long-term growth partnership</text>
+</svg>

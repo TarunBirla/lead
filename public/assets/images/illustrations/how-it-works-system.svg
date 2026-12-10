@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 390" fill="none" role="img" aria-label="9-step Nexteck End-to-End Business Growth System diagram">
+  <rect x="6" y="6" width="1068" height="378" rx="24" fill="#F5F8FC" stroke="#E5EAF2" stroke-width="1.5"/>
+
+  <!-- Row 1: Steps 1-3 -->
+  <path d="M332 82 H382 M698 82 H748" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <!-- Connector Row 1 -> Row 2 -->
+  <path d="M908 134 V156 H172 V176" stroke="#5B5CEB" stroke-width="2.2" stroke-dasharray="5 4" fill="none"/>
+  <!-- Row 2: Steps 4-6 -->
+  <path d="M332 214 H382 M698 214 H748" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <!-- Connector Row 2 -> Row 3 -->
+  <path d="M908 266 V288 H172 V304" stroke="#102A56" stroke-width="2.2" stroke-dasharray="5 4" fill="none"/>
+  <!-- Row 3: Steps 7-9 -->
+  <path d="M332 332 H382 M698 332 H748" stroke="#102A56" stroke-width="2.5" stroke-dasharray="5 4"/>
+
+  <!-- Step Cards Row 1 -->
+  <rect x="28" y="34" width="304" height="98" rx="16" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <circle cx="58" cy="64" r="16" fill="#EAF2FF"/><text x="58" y="69" text-anchor="middle" fill="#2563EB" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">1</text>
+  <text x="86" y="68" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Understand the Business</text>
+  <text x="86" y="90" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Services, margins, capacity &amp; goals</text>
+
+  <rect x="382" y="34" width="316" height="98" rx="16" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <circle cx="412" cy="64" r="16" fill="#EAF2FF"/><text x="412" y="69" text-anchor="middle" fill="#2563EB" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">2</text>
+  <text x="440" y="68" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Define Target Audience</text>
+  <text x="440" y="90" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Ideal sectors, company size &amp; buyers</text>
+
+  <rect x="748" y="34" width="304" height="98" rx="16" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <circle cx="778" cy="64" r="16" fill="#EEF2FF"/><text x="778" y="69" text-anchor="middle" fill="#5B5CEB" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">3</text>
+  <text x="806" y="68" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Build Growth Strategy</text>
+  <text x="806" y="90" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Clear offer &amp; channel roadmap</text>
+
+  <!-- Step Cards Row 2 -->
+  <rect x="28" y="170" width="304" height="96" rx="16" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <circle cx="58" cy="200" r="16" fill="#EAF2FF"/><text x="58" y="205" text-anchor="middle" fill="#2563EB" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">4</text>
+  <text x="86" y="204" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Generate Potential Leads</text>
+  <text x="86" y="226" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Verified outbound outreach campaigns</text>
+
+  <rect x="382" y="170" width="316" height="96" rx="16" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <circle cx="412" cy="200" r="16" fill="#EAF2FF"/><text x="412" y="205" text-anchor="middle" fill="#2563EB" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">5</text>
+  <text x="440" y="204" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Publish Helpful Content</text>
+  <text x="440" y="226" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">LinkedIn, Instagram &amp; educational guides</text>
+
+  <rect x="748" y="170" width="304" height="96" rx="16" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <circle cx="778" cy="200" r="16" fill="#EEF2FF"/><text x="778" y="205" text-anchor="middle" fill="#5B5CEB" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">6</text>
+  <text x="806" y="204" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Improve Search Visibility</text>
+  <text x="806" y="226" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">SEO, AEO &amp; GEO clarity for buyers</text>
+
+  <!-- Step Cards Row 3 -->
+  <rect x="28" y="294" width="304" height="72" rx="16" fill="#2563EB"/>
+  <circle cx="58" cy="330" r="16" fill="rgba(255,255,255,0.2)"/><text x="58" y="335" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">7</text>
+  <text x="86" y="326" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Convert Visitors to Enquiries</text>
+  <text x="86" y="346" fill="#DBEAFE" font-family="Inter, Arial, sans-serif" font-size="11.5">Audit landing pages &amp; call booking</text>
+
+  <rect x="382" y="294" width="316" height="72" rx="16" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <circle cx="412" cy="330" r="16" fill="#EAF2FF"/><text x="412" y="335" text-anchor="middle" fill="#2563EB" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">8</text>
+  <text x="440" y="326" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Measure Performance</text>
+  <text x="440" y="346" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Track replies, forms &amp; booked calls</text>
+
+  <rect x="748" y="294" width="304" height="72" rx="16" fill="#102A56"/>
+  <circle cx="778" cy="330" r="16" fill="rgba(255,255,255,0.16)"/><text x="778" y="335" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">9</text>
+  <text x="806" y="326" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Improve the Strategy</text>
+  <text x="806" y="346" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="11.5">Weekly refinement &amp; scaling winners</text>
+</svg>

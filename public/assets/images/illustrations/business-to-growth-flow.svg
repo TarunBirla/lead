@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 210" fill="none" role="img" aria-label="Business to Strategy to Marketing to Leads to Conversations to Growth diagram">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#102A56" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <!-- Connectors -->
+  <path d="M168 105 H194 M352 105 H378 M536 105 H562 M720 105 H746 M904 105 H930" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="5 4" stroke-linecap="round"/>
+  <polygon points="196,105 188,100 188,110" fill="#2563EB"/>
+  <polygon points="380,105 372,100 372,110" fill="#2563EB"/>
+  <polygon points="564,105 556,100 556,110" fill="#2563EB"/>
+  <polygon points="748,105 740,100 740,110" fill="#2563EB"/>
+  <polygon points="932,105 924,100 924,110" fill="#2563EB"/>
+
+  <!-- 1. Business -->
+  <g filter="url(#sh)">
+    <rect x="12" y="24" width="156" height="162" rx="18" fill="#FFFFFF" stroke="#E5EAF2"/>
+    <rect x="28" y="40" width="40" height="40" rx="11" fill="#EAF2FF"/>
+    <rect x="40" y="52" width="16" height="16" rx="3" stroke="#2563EB" stroke-width="2"/>
+    <text x="28" y="106" fill="#2563EB" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">01</text>
+    <text x="28" y="128" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Business</text>
+    <text x="28" y="148" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Your services, goals</text>
+    <text x="28" y="164" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">&amp; ideal clients</text>
+  </g>
+
+  <!-- 2. Strategy -->
+  <g filter="url(#sh)">
+    <rect x="196" y="24" width="156" height="162" rx="18" fill="#FFFFFF" stroke="#E5EAF2"/>
+    <rect x="212" y="40" width="40" height="40" rx="11" fill="#EEF2FF"/>
+    <circle cx="232" cy="60" r="9" stroke="#5B5CEB" stroke-width="2"/>
+    <circle cx="232" cy="60" r="3" fill="#5B5CEB"/>
+    <text x="212" y="106" fill="#5B5CEB" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">02</text>
+    <text x="212" y="128" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Strategy</text>
+    <text x="212" y="148" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Clear plan, audience</text>
+    <text x="212" y="164" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">&amp; offer positioning</text>
+  </g>
+
+  <!-- 3. Marketing -->
+  <g filter="url(#sh)">
+    <rect x="380" y="24" width="156" height="162" rx="18" fill="#FFFFFF" stroke="#E5EAF2"/>
+    <rect x="396" y="40" width="40" height="40" rx="11" fill="#EAF2FF"/>
+    <path d="M408 66 L416 56 L422 61 L428 52" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="396" y="106" fill="#2563EB" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">03</text>
+    <text x="396" y="128" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Marketing</text>
+    <text x="396" y="148" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Outbound, social &amp;</text>
+    <text x="396" y="164" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">search visibility</text>
+  </g>
+
+  <!-- 4. Leads -->
+  <g filter="url(#sh)">
+    <rect x="564" y="24" width="156" height="162" rx="18" fill="#FFFFFF" stroke="#E5EAF2"/>
+    <rect x="580" y="40" width="40" height="40" rx="11" fill="#EAF2FF"/>
+    <path d="M592 53 H608 L602 62 V69 L598 67 V62 Z" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+    <text x="580" y="106" fill="#2563EB" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">04</text>
+    <text x="580" y="128" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Leads</text>
+    <text x="580" y="148" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Interested buyers</text>
+    <text x="580" y="164" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">requesting an audit</text>
+  </g>
+
+  <!-- 5. Conversations -->
+  <g filter="url(#sh)">
+    <rect x="748" y="24" width="156" height="162" rx="18" fill="#FFFFFF" stroke="#E5EAF2"/>
+    <rect x="764" y="40" width="40" height="40" rx="11" fill="#EEF2FF"/>
+    <path d="M775 54 H793 V66 H782 L776 71 V66 H775 Z" stroke="#5B5CEB" stroke-width="2" stroke-linejoin="round"/>
+    <text x="764" y="106" fill="#5B5CEB" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">05</text>
+    <text x="764" y="128" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Conversations</text>
+    <text x="764" y="148" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Discovery calls with</text>
+    <text x="764" y="164" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">decision-makers</text>
+  </g>
+
+  <!-- 6. Growth -->
+  <g filter="url(#sh)">
+    <rect x="932" y="24" width="176" height="162" rx="18" fill="#102A56"/>
+    <rect x="948" y="40" width="40" height="40" rx="11" fill="rgba(255,255,255,0.14)"/>
+    <path d="M959 66 L966 59 L970 63 L977 54 M971 54 H977 V60" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="948" y="106" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">06</text>
+    <text x="948" y="128" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Growth</text>
+    <text x="948" y="148" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="11.5">Predictable pipeline &amp;</text>
+    <text x="948" y="164" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="11.5">measurable revenue</text>
+  </g>
+</svg>

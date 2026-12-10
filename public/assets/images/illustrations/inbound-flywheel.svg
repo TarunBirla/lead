@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 280" fill="none" role="img" aria-label="Inbound Marketing Content to Lead Capture Diagram">
+  <rect x="6" y="6" width="968" height="268" rx="22" fill="#F5F8FC" stroke="#E5EAF2" stroke-width="1.5"/>
+  <path d="M216 140 H260 M450 140 H494 M684 140 H728" stroke="#5B5CEB" stroke-width="2.5" stroke-dasharray="5 4"/>
+
+  <rect x="30" y="54" width="186" height="172" rx="16" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <rect x="46" y="70" width="44" height="24" rx="12" fill="#EAF2FF"/>
+  <text x="68" y="86" text-anchor="middle" fill="#2563EB" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">CREATE</text>
+  <text x="46" y="120" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">Helpful Content</text>
+  <text x="46" y="142" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Real audit lessons,</text>
+  <text x="46" y="159" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">short videos &amp; guides</text>
+  <text x="46" y="176" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">answering buyer pain</text>
+
+  <rect x="264" y="54" width="186" height="172" rx="16" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <rect x="280" y="70" width="54" height="24" rx="12" fill="#EEF2FF"/>
+  <text x="307" y="86" text-anchor="middle" fill="#5B5CEB" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">PUBLISH</text>
+  <text x="280" y="120" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">LinkedIn &amp; IG</text>
+  <text x="280" y="142" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Consistent posts plus</text>
+  <text x="280" y="159" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">boosting only top-</text>
+  <text x="280" y="176" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">performing winners</text>
+
+  <rect x="498" y="54" width="186" height="172" rx="16" fill="#FFFFFF" stroke="#E5EAF2"/>
+  <rect x="514" y="70" width="54" height="24" rx="12" fill="#EAF2FF"/>
+  <text x="541" y="86" text-anchor="middle" fill="#2563EB" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">ATTRACT</text>
+  <text x="514" y="120" fill="#14233B" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">Website Visits</text>
+  <text x="514" y="142" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">Bio links &amp; post CTAs</text>
+  <text x="514" y="159" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">bring interested owners</text>
+  <text x="514" y="176" fill="#66758A" font-family="Inter, Arial, sans-serif" font-size="11.5">straight to Nexteck</text>
+
+  <rect x="732" y="54" width="218" height="172" rx="16" fill="#2563EB"/>
+  <rect x="748" y="70" width="64" height="24" rx="12" fill="rgba(255,255,255,0.2)"/>
+  <text x="780" y="86" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">CAPTURE</text>
+  <text x="748" y="120" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">Audit Enquiries</text>
+  <text x="748" y="142" fill="#DBEAFE" font-family="Inter, Arial, sans-serif" font-size="11.5">Clear forms convert</text>
+  <text x="748" y="159" fill="#DBEAFE" font-family="Inter, Arial, sans-serif" font-size="11.5">readers into scheduled</text>
+  <text x="748" y="176" fill="#DBEAFE" font-family="Inter, Arial, sans-serif" font-size="11.5">discovery calls</text>
+</svg>
