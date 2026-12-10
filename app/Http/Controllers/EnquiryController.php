@@ -136,7 +136,15 @@ class EnquiryController extends Controller
 
         return redirect()
             ->to(route('technology-audit') . '#audit-form-section')
-            ->with('audit_success', 'Thank you, ' . $audit->name . '. Your Free Technology Audit request for ' . $audit->company_name . ' has been received. We will review your website and follow up within one business day.');
+            ->with('audit_success', 'Thank you, ' . $audit->name . '. Your Free Technology Audit request for ' . $audit->company_name . ' has been received. We will review your website and follow up within one business day.')
+            ->with('audit_booked_brief', [
+                'name' => $audit->name,
+                'company_name' => $audit->company_name,
+                'company_size' => $audit->company_size,
+                'industry' => $audit->industry,
+                'main_challenge' => $audit->main_challenge,
+                'additional_message' => $audit->additional_message,
+            ]);
     }
 
     /**

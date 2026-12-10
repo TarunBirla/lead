@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Nexteck Business Growth System | Consistent B2B Lead Generation')
-@section('meta_description', 'Turn your business into a consistent lead generation machine. Nexteck combines outbound outreach, inbound marketing, SEO & AI visibility, and free technology audits.')
+@section('title', 'Nexteck — Human + AI Lead Generation Engine')
+@section('meta_description', 'Turn your business into a consistent lead generation machine. Nexteck pairs result-oriented AI execution with mandatory Human Approval Gates across Outbound, Inbound, and SEO/AEO/GEO.')
 @section('canonical', route('home'))
 
 @push('schema')
@@ -36,14 +36,6 @@
         },
         {
             "@type": "Question",
-            "name": "Does Nexteck guarantee top Google rankings or AI search mentions?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. Nobody can honestly guarantee search rankings or AI citations. What we do is put strong technical foundations, helpful buyer-focused answers, and structured data in place so search engines and AI assistants can understand your business clearly."
-            }
-        },
-        {
-            "@type": "Question",
             "name": "Who approves the emails and social media posts before they are sent?",
             "acceptedAnswer": {
                 "@type": "Answer",
@@ -56,7 +48,7 @@
 @endpush
 
 @section('content')
-{{-- 1. HERO SECTION --}}
+{{-- 1. HERO SECTION (Exact Figma RovaLeadEngine Layout) --}}
 <section id="thesis" class="border-b border-light-outline-variant bg-light-surface-container-lowest">
     <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
@@ -65,48 +57,48 @@
             <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
                 <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant">
                     <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified_user</span>
-                    <span class="font-label text-label-sm">NEXTECK BUSINESS GROWTH SYSTEM · HUMAN + AI</span>
+                    <span class="font-label text-label-sm">BRAND-SAFE LEAD GENERATION · NEXTECK ARCHITECTURE</span>
                 </div>
 
                 <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
-                    Turn Your Business Into a <span class="text-light-primary">Consistent Lead Generation</span> Machine.
+                    Consistent Lead Generation. Built by Human + AI.
                 </h1>
 
                 <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
-                    Discover a smarter way to attract potential customers, improve your online visibility, and turn business opportunities into meaningful conversations—with mandatory Human Approval Gates so nothing ever spoils your brand.
+                    Generic AI tools flood inboxes with off-brand noise. Nexteck pairs result-oriented AI execution with mandatory Human Approval Gates—so every email, social post, and pound spent drives booked calls without ever spoiling your brand.
                 </p>
 
                 <div class="flex flex-wrap items-center gap-gutter-md">
-                    <a href="{{ route('technology-audit') }}" data-nx-cta
+                    <a href="#engine" data-nx-cta
                        class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
-                        <span class="font-body text-label-lg">Get Your Free Technology Audit</span>
-                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                        <span class="font-body text-label-lg">Explore the 3-track engine</span>
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
                     </a>
 
-                    <a href="{{ route('how-it-works') }}" data-nx-cta
+                    <a href="{{ route('technology-audit') }}" data-nx-cta
                        class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
-                        <span class="font-body text-label-lg">Explore Our Strategy</span>
+                        <span class="font-body text-label-lg">Book a 30-min audit</span>
                     </a>
                 </div>
 
                 {{-- Compact Proof Strip --}}
                 <div class="grid grid-cols-3 gap-gutter-md pt-gutter-lg border-t border-light-outline-variant">
                     <div class="flex flex-col gap-gutter-xs">
-                        <span class="font-headline text-headline-sm sm:text-headline-md text-light-on-surface tabular-nums">3 Channels</span>
-                        <span class="font-body text-body-sm text-light-on-surface-variant">Outbound, Inbound &amp; SEO/AEO/GEO</span>
+                        <span class="font-headline text-headline-sm sm:text-headline-md text-light-on-surface tabular-nums">3 Tracks</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant">Outbound, Social &amp; SEO/AEO/GEO</span>
                     </div>
                     <div class="flex flex-col gap-gutter-xs">
                         <span class="font-headline text-headline-sm sm:text-headline-md text-light-secondary tabular-nums">100%</span>
                         <span class="font-body text-body-sm text-light-on-surface-variant">Human-approved sends &amp; spend</span>
                     </div>
                     <div class="flex flex-col gap-gutter-xs">
-                        <span class="font-headline text-headline-sm sm:text-headline-md text-light-primary tabular-nums">30 Min</span>
-                        <span class="font-body text-body-sm text-light-on-surface-variant">Free plain-English tech audit</span>
+                        <span class="font-headline text-headline-sm sm:text-headline-md text-light-primary tabular-nums">&lt; 5 min</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant">Target response to audit leads</span>
                     </div>
                 </div>
             </div>
 
-            {{-- Right Interactive Live Gate Preview --}}
+            {{-- Right Interactive Human + AI Gate Demo --}}
             <div class="lg:col-span-5">
                 <div class="rounded bg-light-surface border border-light-outline-variant p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-md">
                     <div class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-md">
@@ -119,14 +111,14 @@
 
                     <div class="flex flex-col gap-gutter-sm bg-light-surface-container-lowest p-gutter-md rounded border border-light-outline-variant">
                         <div class="flex items-center justify-between gap-gutter-xs">
-                            <span class="font-label text-label-sm text-light-primary">OUTBOUND · TIER-1 AUDIT INVITE</span>
-                            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Fit: 94/100</span>
+                            <span class="font-label text-label-sm text-light-primary">TRACK A · TOP-TIER OUTBOUND DRAFT</span>
+                            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Score: 94/100</span>
                         </div>
                         <p class="font-body text-label-lg text-light-on-surface">
-                            &#34;Quick question on your website &amp; lead flow, Sarah&#34;
+                            &#34;Quick question on your Q2 tech stack audit, Sarah&#34;
                         </p>
                         <p class="font-body text-body-sm text-light-on-surface-variant">
-                            Reviewed your UK logistics site—spotted three manual handoffs between enquiry forms and follow-up. Happy to share a 30-minute Free Technology Audit checklist.
+                            Noticed Hartwell Logistics expanded to 42 staff in Leeds. We mapped three manual handoffs in your dispatch workflow—happy to share the 30-minute audit checklist we use with UK SMEs.
                         </p>
                     </div>
 
@@ -141,11 +133,11 @@
                         </div>
                     </div>
 
-                    <div class="pt-gutter-xs">
+                    <div class="pt-gutter-sm">
                         <button id="hero-approve-btn" type="button"
                                 class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-secondary text-light-on-secondary border border-light-secondary hover:bg-light-tertiary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change">
                             <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
-                            <span id="hero-approve-label" class="font-body text-label-lg">Approve &amp; queue 4-step sequence</span>
+                            <span id="hero-approve-label" class="font-body text-label-lg">Approve &amp; queue sequence</span>
                         </button>
                     </div>
                 </div>
@@ -155,16 +147,16 @@
     </div>
 </section>
 
-{{-- 2. CLARITY BEFORE COMPLEXITY / THREE PILLARS --}}
+{{-- 2. AUDIENCE PLAYBOOK SECTION (Who runs Nexteck) --}}
 <section class="border-b border-light-outline-variant bg-light-surface">
     <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg">
             <div>
-                <span class="font-label text-label-md text-light-primary block mb-gutter-xs">CLARITY BEFORE COMPLEXITY</span>
-                <h2 class="font-headline text-headline-lg text-light-on-surface">A Practical System Built for Business Owners</h2>
+                <span class="font-label text-label-md text-light-primary block mb-gutter-xs">BUILT FOR THREE TEAMS</span>
+                <h2 class="font-headline text-headline-lg text-light-on-surface">Who runs Nexteck</h2>
             </div>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
-                Nexteck builds one clear journey where every marketing and technology activity supports the next—from first impression to booked sales conversation.
+                One Human + AI architecture tailored to how UK SMEs, agencies, and growth teams win qualified calls.
             </p>
         </div>
 
@@ -172,17 +164,17 @@
             <article class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
                 <div class="flex flex-col gap-gutter-sm">
                     <div class="flex items-center justify-between">
-                        <span class="font-label text-label-sm text-light-primary">01 · IDEAL BUYERS</span>
-                        <span class="material-symbols-outlined text-light-on-surface-variant text-title-md" aria-hidden="true">explore</span>
+                        <span class="font-label text-label-sm text-light-primary">UK SMES · 10–100 STAFF</span>
+                        <span class="material-symbols-outlined text-light-on-surface-variant text-title-md" aria-hidden="true">storefront</span>
                     </div>
-                    <h3 class="font-headline text-headline-sm text-light-on-surface">Built Around Real Buyers</h3>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">Founders &amp; Business Owners</h3>
                     <p class="font-body text-body-md text-light-on-surface-variant">
-                        We start by defining exactly who your best customers are, what problems keep them awake, and why they choose to speak with you.
+                        Turn a free 30-minute technology audit into booked discovery calls. You approve every message and pound spent in 15 minutes a week.
                     </p>
                 </div>
                 <div class="pt-gutter-md border-t border-light-outline-variant">
                     <a href="{{ route('technology-audit') }}" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-light-primary-container">
-                        <span>Book Free Audit</span>
+                        <span>Book SME audit</span>
                         <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
                     </a>
                 </div>
@@ -191,17 +183,17 @@
             <article class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
                 <div class="flex flex-col gap-gutter-sm">
                     <div class="flex items-center justify-between">
-                        <span class="font-label text-label-sm text-light-primary">02 · CONNECTED SYSTEM</span>
-                        <span class="material-symbols-outlined text-light-on-surface-variant text-title-md" aria-hidden="true">layers</span>
+                        <span class="font-label text-label-sm text-light-primary">MULTI-CLIENT DELIVERY</span>
+                        <span class="material-symbols-outlined text-light-on-surface-variant text-title-md" aria-hidden="true">workspaces</span>
                     </div>
-                    <h3 class="font-headline text-headline-sm text-light-on-surface">Every Channel Connected</h3>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">B2B Marketing Agencies</h3>
                     <p class="font-body text-body-md text-light-on-surface-variant">
-                        Direct emails, LinkedIn and Instagram posts, and search articles all guide interested decision-makers to one high-clarity audit page.
+                        Scale outbound, social, and GEO blogs across client accounts with strict brand guardrails, verified contact sourcing, and zero auto-DMs.
                     </p>
                 </div>
                 <div class="pt-gutter-md border-t border-light-outline-variant">
-                    <a href="{{ route('how-it-works') }}" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-light-primary-container">
-                        <span>See 9-Step System</span>
+                    <a href="{{ route('contact') }}" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-light-primary-container">
+                        <span>Request agency demo</span>
                         <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
                     </a>
                 </div>
@@ -210,17 +202,17 @@
             <article class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
                 <div class="flex flex-col gap-gutter-sm">
                     <div class="flex items-center justify-between">
-                        <span class="font-label text-label-sm text-light-secondary">03 · HUMAN CONTROL</span>
-                        <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">verified_user</span>
+                        <span class="font-label text-label-sm text-light-primary">PIPELINE &amp; REVOPS</span>
+                        <span class="material-symbols-outlined text-light-on-surface-variant text-title-md" aria-hidden="true">trending_up</span>
                     </div>
-                    <h3 class="font-headline text-headline-sm text-light-on-surface">You Stay in Control</h3>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">In-House Growth Teams</h3>
                     <p class="font-body text-body-md text-light-on-surface-variant">
-                        Nothing is sent or published without your review. Every step is measured weekly so you see what brings real enquiries—not vanity numbers.
+                        Connect 5M+ verified contacts, LinkedIn/Instagram winners, and AI-readable daily blogs into one conversion funnel with weekly telemetry.
                     </p>
                 </div>
                 <div class="pt-gutter-md border-t border-light-outline-variant">
                     <a href="#engine" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-light-primary-container">
-                        <span>Inspect 3-Track Engine</span>
+                        <span>Inspect engine specs</span>
                         <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
                     </a>
                 </div>
@@ -229,106 +221,97 @@
     </div>
 </section>
 
-{{-- 3. THREE LEAD-GENERATION CHANNELS SHOWCASE --}}
+{{-- 3. UK SME SUCCESS STORIES SECTION (Exact Figma Layout) --}}
 <section class="border-b border-light-outline-variant bg-light-surface-container-lowest">
     <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
             <div>
-                <span class="font-label text-label-md text-light-secondary block mb-gutter-xs">THREE WAYS CUSTOMERS FIND YOU</span>
+                <span class="font-label text-label-md text-light-secondary block mb-gutter-xs">REAL UK SME OUTCOMES</span>
                 <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
-                    Three Lead-Generation Channels Working Together.
+                    Trusted by founders who protect their brand.
                 </h2>
             </div>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
-                Fast direct outreach, trust-building social content, and compounding search &amp; AI visibility—all pointing to one clear conversion flow.
+                How UK procurement leaders, hospitality platforms, and engineering SMEs turn Human + AI discipline into booked calls.
             </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
-            {{-- Channel 1: Outbound --}}
+            {{-- Story 1: Pearlcon --}}
             <article class="h-full flex flex-col justify-between rounded bg-light-surface border border-light-outline-variant overflow-hidden">
                 <div>
                     <img src="{{ asset('assets/images/services/outbound-outreach.webp') }}"
-                         alt="Growth strategist and business director reviewing verified outbound contact lists"
+                         alt="Industrial procurement director at Pearlcon in a UK office"
                          loading="lazy" width="720" height="440"
-                         class="w-full h-52 sm:h-56 object-cover border-b border-light-outline-variant">
-                    <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                         class="w-full h-44 sm:h-56 object-cover border-b border-light-outline-variant">
+                    <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-sm">
                         <div class="flex items-center justify-between gap-gutter-sm">
-                            <span class="font-label text-label-sm text-light-primary">CHANNEL 01 · OUTBOUND</span>
-                            <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">FASTEST START</span>
+                            <span class="font-label text-label-sm text-light-primary">PEARLCON.COM · INDUSTRIAL MRO</span>
+                            <a href="{{ route('outbound') }}" class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm hover:opacity-90">TRACK A</a>
                         </div>
                         <h3 class="font-headline text-headline-sm text-light-on-surface">
-                            1. Outbound Lead Generation
+                            &#34;Every EPC outreach email reads like our senior buyer wrote it.&#34;
                         </h3>
                         <p class="font-body text-body-sm text-light-on-surface-variant">
-                            We identify and verify corporate decision-makers matching your ideal profile, then send polite, personalised 4-step emails introducing your Free Technology Audit.
+                            Pearlcon sources spare parts across 5,000+ global manufacturers. Nexteck tiered 300 UK &amp; EMEA plant directors for 1-to-1 procurement audits while keeping every send human-approved.
                         </p>
                     </div>
                 </div>
-                <div class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between">
-                    <a href="{{ route('outbound') }}" class="font-body text-label-lg text-light-primary hover:text-light-primary-container inline-flex items-center gap-1">
-                        <span>Explore Outbound</span>
-                        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
-                    </a>
-                    <span class="font-label text-label-sm text-light-secondary tabular-nums">&lt; 3% BOUNCE</span>
+                <div class="px-gutter-md lg:px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between">
+                    <span class="font-headline text-headline-sm text-light-primary tabular-nums">4.6x RFQ lift</span>
+                    <span class="font-label text-label-sm text-light-secondary tabular-nums">1.3% BOUNCE</span>
                 </div>
             </article>
 
-            {{-- Channel 2: Inbound --}}
+            {{-- Story 2: HYST --}}
             <article class="h-full flex flex-col justify-between rounded bg-light-surface border border-light-outline-variant overflow-hidden">
                 <div>
                     <img src="{{ asset('assets/images/services/inbound-marketing.webp') }}"
-                         alt="Marketing professionals planning LinkedIn and Instagram business growth content"
+                         alt="Independent restaurant partner using HYST in West London"
                          loading="lazy" width="720" height="440"
-                         class="w-full h-52 sm:h-56 object-cover border-b border-light-outline-variant">
-                    <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                         class="w-full h-44 sm:h-56 object-cover border-b border-light-outline-variant">
+                    <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-sm">
                         <div class="flex items-center justify-between gap-gutter-sm">
-                            <span class="font-label text-label-sm text-light-primary">CHANNEL 02 · INBOUND</span>
-                            <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">BUILDS TRUST</span>
+                            <span class="font-label text-label-sm text-light-primary">HYST.UK · HOSPITALITY TECH</span>
+                            <a href="{{ route('inbound') }}" class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm hover:opacity-90">TRACK B</a>
                         </div>
                         <h3 class="font-headline text-headline-sm text-light-on-surface">
-                            2. Inbound Marketing
+                            &#34;We only boosted posts that independent owners already saved.&#34;
                         </h3>
                         <p class="font-body text-body-sm text-light-on-surface-variant">
-                            We turn real audit lessons and customer questions into clear LinkedIn posts, Instagram carousels, and short explainer videos—boosting only proven winners.
+                            HYST helps West London restaurants keep 100% commission-free revenue. Nexteck turned merchant savings stories into LinkedIn &amp; Instagram winners, capping boosts at £20/day.
                         </p>
                     </div>
                 </div>
-                <div class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between">
-                    <a href="{{ route('inbound') }}" class="font-body text-label-lg text-light-primary hover:text-light-primary-container inline-flex items-center gap-1">
-                        <span>Explore Inbound</span>
-                        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
-                    </a>
-                    <span class="font-label text-label-sm text-light-secondary tabular-nums">0 AUTO-DMS</span>
+                <div class="px-gutter-md lg:px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between">
+                    <span class="font-headline text-headline-sm text-light-primary tabular-nums">38 venues</span>
+                    <span class="font-label text-label-sm text-light-secondary tabular-nums">£20/DAY CAP</span>
                 </div>
             </article>
 
-            {{-- Channel 3: SEO, AEO & GEO --}}
+            {{-- Story 3: Thames Valley Precision --}}
             <article class="h-full flex flex-col justify-between rounded bg-light-surface border border-light-outline-variant overflow-hidden">
                 <div>
                     <img src="{{ asset('assets/images/services/seo-ai-visibility.webp') }}"
-                         alt="Consultant and business leader reviewing Google search and AI visibility performance"
+                         alt="Operations director at a UK precision engineering firm"
                          loading="lazy" width="720" height="440"
-                         class="w-full h-52 sm:h-56 object-cover border-b border-light-outline-variant">
-                    <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                         class="w-full h-44 sm:h-56 object-cover border-b border-light-outline-variant">
+                    <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-sm">
                         <div class="flex items-center justify-between gap-gutter-sm">
-                            <span class="font-label text-label-sm text-light-primary">CHANNEL 03 · SEARCH &amp; AI</span>
-                            <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">COMPOUNDS</span>
+                            <span class="font-label text-label-sm text-light-primary">THAMES VALLEY · ENGINEERING</span>
+                            <a href="{{ route('seo-ai') }}" class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm hover:opacity-90">TRACK C</a>
                         </div>
                         <h3 class="font-headline text-headline-sm text-light-on-surface">
-                            3. SEO, AEO &amp; GEO Visibility
+                            &#34;AI assistants now cite our technical guides in buyer searches.&#34;
                         </h3>
                         <p class="font-body text-body-sm text-light-on-surface-variant">
-                            We structure your site with clean HTML, answer-first buyer guides, and technical schema so Google and AI assistants understand your services accurately.
+                            A 35-staff UK manufacturer replaced cold agency blasts with Nexteck&#39;s fact-checked daily AEO/GEO blogs and 5-minute audit booking flow—winning steady inbound calls.
                         </p>
                     </div>
                 </div>
-                <div class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between">
-                    <a href="{{ route('seo-geo-aeo-aio-sxo') }}" class="font-body text-label-lg text-light-primary hover:text-light-primary-container inline-flex items-center gap-1">
-                        <span>Explore 5-Pillar SEO</span>
-                        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
-                    </a>
-                    <span class="font-label text-label-sm text-light-secondary">SCHEMA READY</span>
+                <div class="px-gutter-md lg:px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between">
+                    <span class="font-headline text-headline-sm text-light-primary tabular-nums">11 calls / mo</span>
+                    <span class="font-label text-label-sm text-light-secondary tabular-nums">&lt; 5 MIN REPLY</span>
                 </div>
             </article>
         </div>
@@ -336,23 +319,23 @@
 </section>
 
 {{-- 4. INTERACTIVE 3-TRACK ENGINE BLUEPRINT --}}
-<section id="engine" class="border-b border-light-outline-variant bg-light-surface">
+<section id="engine" class="border-b border-light-outline-variant bg-light-surface-container-lowest">
     <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section">
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg mb-gutter-xl">
             <div class="max-w-2xl">
-                <span class="font-label text-label-md text-light-primary block mb-gutter-xs">INTERACTIVE SYSTEM BLUEPRINT</span>
+                <span class="font-label text-label-md text-light-primary block mb-gutter-xs">INTERACTIVE ENGINE BLUEPRINT</span>
                 <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
                     Three tracks feed one conversion page.
                 </h2>
                 <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm">
-                    Select a track below and click any step to inspect what Nexteck executes versus what your team approves.
+                    Select a track below and click any step to inspect what Nexteck AI executes versus what your team approves.
                 </p>
             </div>
 
-            <div class="flex flex-wrap items-center gap-gutter-md p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant self-start lg:self-auto">
+            <div class="flex flex-wrap items-center gap-gutter-md p-gutter-sm rounded bg-light-surface border border-light-outline-variant self-start lg:self-auto">
                 <div class="flex items-center gap-gutter-xs">
                     <span class="w-2.5 h-2.5 rounded-sm bg-light-primary"></span>
-                    <span class="font-label text-label-sm text-light-on-surface">NEXTECK PREPARES</span>
+                    <span class="font-label text-label-sm text-light-on-surface">NEXTECK AI EXECUTES</span>
                 </div>
                 <div class="flex items-center gap-gutter-xs">
                     <span class="w-2.5 h-2.5 rounded-sm bg-light-secondary"></span>
@@ -363,31 +346,31 @@
 
         {{-- Track Tabs --}}
         <div role="tablist" aria-label="Nexteck 3-track engine" class="grid grid-cols-2 sm:inline-flex flex-wrap gap-gutter-xs p-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant mb-gutter-lg">
-            <button role="tab" type="button" id="tab-track-a" aria-selected="true" data-track="a"
-                    class="track-tab px-3 sm:px-gutter-md py-2 sm:py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant transition-colors duration-state-change ease-state-change text-left sm:text-center">
+            <button role="tab" type="button" id="tab-track-a" aria-selected="true" tabindex="0" data-track="a"
+                    class="track-tab px-2 sm:px-gutter-md py-2 sm:py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant transition-colors duration-state-change ease-state-change">
                 <span class="font-body text-body-sm sm:text-label-lg">Track A · Outbound</span>
             </button>
-            <button role="tab" type="button" id="tab-track-b" aria-selected="false" data-track="b"
-                    class="track-tab px-3 sm:px-gutter-md py-2 sm:py-2.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change text-left sm:text-center">
-                <span class="font-body text-body-sm sm:text-label-lg">Track B · Inbound</span>
+            <button role="tab" type="button" id="tab-track-b" aria-selected="false" tabindex="-1" data-track="b"
+                    class="track-tab px-2 sm:px-gutter-md py-2 sm:py-2.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+                <span class="font-body text-body-sm sm:text-label-lg">Track B · Social &amp; Boost</span>
             </button>
-            <button role="tab" type="button" id="tab-track-c" aria-selected="false" data-track="c"
-                    class="track-tab px-3 sm:px-gutter-md py-2 sm:py-2.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change text-left sm:text-center">
-                <span class="font-body text-body-sm sm:text-label-lg">Track C · SEO/AEO/GEO</span>
+            <button role="tab" type="button" id="tab-track-c" aria-selected="false" tabindex="-1" data-track="c"
+                    class="track-tab px-2 sm:px-gutter-md py-2 sm:py-2.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+                <span class="font-body text-body-sm sm:text-label-lg">Track C · SEO, AEO &amp; GEO</span>
             </button>
-            <button role="tab" type="button" id="tab-track-d" aria-selected="false" data-track="d"
-                    class="track-tab px-3 sm:px-gutter-md py-2 sm:py-2.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change text-left sm:text-center">
-                <span class="font-body text-body-sm sm:text-label-lg">Lead Conversion</span>
+            <button role="tab" type="button" id="tab-track-d" aria-selected="false" tabindex="-1" data-track="d"
+                    class="track-tab px-2 sm:px-gutter-md py-2 sm:py-2.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+                <span class="font-body text-body-sm sm:text-label-lg">Convert &amp; Book</span>
             </button>
         </div>
 
-        {{-- 4-Step Pipeline Grid + Step Inspector --}}
+        {{-- Track Steps Grid + Inspector Split --}}
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
             <div class="lg:col-span-8">
                 <div id="track-steps-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch"></div>
             </div>
 
-            <aside aria-label="Step inspector" class="lg:col-span-4 rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <aside aria-label="Step inspector" class="lg:col-span-4 rounded bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
                 <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
                     <span id="inspector-code" class="font-label text-label-md text-light-primary">TRACK A · STEP 01</span>
                     <span id="inspector-gate" class="inline-flex items-center px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">AI + HUMAN</span>
@@ -398,11 +381,11 @@
                 </h3>
 
                 <div class="flex flex-col gap-gutter-xs">
-                    <span class="font-label text-label-sm text-light-primary">WHAT NEXTECK EXECUTES</span>
+                    <span class="font-label text-label-sm text-light-primary">WHAT NEXTECK AI DOES</span>
                     <p id="inspector-ai" class="font-body text-body-sm text-light-on-surface-variant"></p>
                 </div>
 
-                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded bg-light-surface border border-light-outline-variant">
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant">
                     <span class="font-label text-label-sm text-light-secondary">HUMAN APPROVAL GATE</span>
                     <p id="inspector-human" class="font-body text-body-sm text-light-on-surface"></p>
                 </div>
@@ -416,10 +399,10 @@
     </div>
 </section>
 
-{{-- 5. WEEKLY REVIEW LOOP --}}
-<section id="loop" class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+{{-- 5. WEEKLY REVIEW LOOP SECTION --}}
+<section id="loop" class="border-b border-light-outline-variant bg-light-surface">
     <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl">
-        <div class="rounded bg-light-surface border border-light-outline-variant p-gutter-lg lg:p-gutter-xl">
+        <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg lg:p-gutter-xl">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
                 <div class="lg:col-span-7 flex flex-col gap-gutter-md">
                     <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
@@ -428,40 +411,40 @@
                     </div>
 
                     <h2 class="font-headline text-headline-lg text-light-on-surface text-balance">
-                        Review weekly numbers. Refine the weakest links.
+                        Paste your weekly numbers. Nexteck rewrites the weakest links.
                     </h2>
 
                     <p class="font-body text-body-md text-light-on-surface-variant">
-                        Every week, we track email delivery, social engagement, search clicks, and audit bookings—isolating which messages produce real calls and rewriting underperformers quickly.
+                        Every week, feed your email, social, boost, and booking numbers into Nexteck. It isolates which message, post, audience, or boost produced the most booked calls—then rewrites the underperformers and feeds both outbound and content tracks.
                     </p>
 
                     <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
                         <button type="button" data-week="1" class="week-toggle flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change">
                             Week 1 Baseline
                         </button>
-                        <button type="button" data-week="4" class="week-toggle flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg transition-colors duration-state-change ease-state-change">
+                        <button type="button" data-week="4" class="week-toggle flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-body text-label-lg transition-colors duration-state-change ease-state-change">
                             Week 4 Compounded
                         </button>
                     </div>
                 </div>
 
                 <div class="lg:col-span-5 grid grid-cols-2 gap-gutter-sm sm:gap-gutter-md">
-                    <div class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+                    <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-xs">
                         <span class="font-label text-label-sm text-light-on-surface-variant">POSITIVE REPLY RATE</span>
                         <span id="loop-reply" class="font-headline text-headline-md sm:text-headline-lg text-light-primary tabular-nums">2.4%</span>
                         <span class="font-body text-body-sm text-light-on-surface-variant">4-touch outbound</span>
                     </div>
-                    <div class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+                    <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-xs">
                         <span class="font-label text-label-sm text-light-on-surface-variant">BOUNCE RATE</span>
                         <span id="loop-bounce" class="font-headline text-headline-md sm:text-headline-lg text-light-secondary tabular-nums">2.1%</span>
                         <span class="font-body text-body-sm text-light-on-surface-variant">Threshold: &lt; 3.0%</span>
                     </div>
-                    <div class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+                    <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-xs">
                         <span class="font-label text-label-sm text-light-on-surface-variant">BOOKINGS / 10 FORMS</span>
                         <span id="loop-booking" class="font-headline text-headline-md sm:text-headline-lg text-light-on-surface tabular-nums">4.2</span>
                         <span class="font-body text-body-sm text-light-on-surface-variant">&lt; 5 min response</span>
                     </div>
-                    <div class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+                    <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-xs">
                         <span class="font-label text-label-sm text-light-on-surface-variant">PROVEN BOOST ROAS</span>
                         <span id="loop-boost" class="font-headline text-headline-md sm:text-headline-lg text-light-secondary tabular-nums">1.8x</span>
                         <span class="font-body text-body-sm text-light-on-surface-variant">Boost winners only</span>
@@ -472,80 +455,16 @@
     </div>
 </section>
 
-{{-- 6. WHY STRUCTURE WINS + TELEMETRY & GUARDRAILS --}}
-<section id="telemetry" class="border-b border-light-outline-variant bg-light-surface">
-    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section flex flex-col gap-gutter-xl">
-
-        {{-- Without vs With Nexteck System --}}
-        <div>
-            <div class="mb-gutter-lg">
-                <span class="font-label text-label-md text-light-primary block mb-gutter-xs">WHY STRUCTURE WINS</span>
-                <h2 class="font-headline text-headline-lg text-light-on-surface">Why Random Marketing Fails — and a Structured System Succeeds</h2>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
-                <div class="p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
-                    <span class="self-start px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">WITHOUT A SYSTEM</span>
-                    <h3 class="font-headline text-headline-sm text-light-on-surface">Disconnected Effort &amp; Unpredictable Months</h3>
-                    <ul class="flex flex-col gap-gutter-sm">
-                        <li class="flex items-start gap-gutter-sm font-body text-body-sm text-light-on-surface-variant">
-                            <span class="material-symbols-outlined text-light-error text-title-md shrink-0" aria-hidden="true">cancel</span>
-                            <span>Occasional social posts with no clear next step for readers</span>
-                        </li>
-                        <li class="flex items-start gap-gutter-sm font-body text-body-sm text-light-on-surface-variant">
-                            <span class="material-symbols-outlined text-light-error text-title-md shrink-0" aria-hidden="true">cancel</span>
-                            <span>Generic cold emails sent without checking if contacts fit</span>
-                        </li>
-                        <li class="flex items-start gap-gutter-sm font-body text-body-sm text-light-on-surface-variant">
-                            <span class="material-symbols-outlined text-light-error text-title-md shrink-0" aria-hidden="true">cancel</span>
-                            <span>A website that explains features instead of customer outcomes</span>
-                        </li>
-                        <li class="flex items-start gap-gutter-sm font-body text-body-sm text-light-on-surface-variant">
-                            <span class="material-symbols-outlined text-light-error text-title-md shrink-0" aria-hidden="true">cancel</span>
-                            <span>Slow responses that let warm enquiries go cold</span>
-                        </li>
-                        <li class="flex items-start gap-gutter-sm font-body text-body-sm text-light-on-surface-variant">
-                            <span class="material-symbols-outlined text-light-error text-title-md shrink-0" aria-hidden="true">cancel</span>
-                            <span>No simple scorecard showing which channel actually works</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="p-gutter-lg rounded bg-light-surface-container-lowest border border-light-secondary flex flex-col gap-gutter-md">
-                    <span class="self-start px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">WITH THE NEXTECK SYSTEM</span>
-                    <h3 class="font-headline text-headline-sm text-light-on-surface">One Connected Lead-Generation Engine</h3>
-                    <ul class="flex flex-col gap-gutter-sm">
-                        <li class="flex items-start gap-gutter-sm font-body text-body-sm text-light-on-surface">
-                            <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0" aria-hidden="true">check_circle</span>
-                            <span>Clear target customer profile shared across every channel</span>
-                        </li>
-                        <li class="flex items-start gap-gutter-sm font-body text-body-sm text-light-on-surface">
-                            <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0" aria-hidden="true">check_circle</span>
-                            <span>Verified outreach paired with helpful LinkedIn &amp; search content</span>
-                        </li>
-                        <li class="flex items-start gap-gutter-sm font-body text-body-sm text-light-on-surface">
-                            <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0" aria-hidden="true">check_circle</span>
-                            <span>Every link directs prospects to a high-value Free Technology Audit</span>
-                        </li>
-                        <li class="flex items-start gap-gutter-sm font-body text-body-sm text-light-on-surface">
-                            <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0" aria-hidden="true">check_circle</span>
-                            <span>Prompt, structured follow-up turning enquiries into booked calls</span>
-                        </li>
-                        <li class="flex items-start gap-gutter-sm font-body text-body-sm text-light-on-surface">
-                            <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0" aria-hidden="true">check_circle</span>
-                            <span>Weekly performance review so weak messages are refined quickly</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        {{-- Telemetry Table & Guardrails Split --}}
+{{-- 6. TELEMETRY & GUARDRAILS SPLIT --}}
+<section id="telemetry" class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            {{-- What to Track Table (7 cols) --}}
             <div class="lg:col-span-7 flex flex-col gap-gutter-md">
                 <div>
                     <span class="font-label text-label-md text-light-primary block mb-gutter-xs">OUTPUT TELEMETRY</span>
-                    <h2 class="font-headline text-headline-lg text-light-on-surface">What we track weekly</h2>
+                    <h2 class="font-headline text-headline-lg text-light-on-surface">What to track</h2>
                 </div>
 
                 <div class="w-full overflow-x-auto rounded border border-light-outline-variant bg-light-surface-container-lowest">
@@ -557,42 +476,47 @@
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-light-outline-variant">
-                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
                                 <td class="px-gutter-md py-3 font-body text-label-lg text-light-on-surface whitespace-nowrap">Email</td>
                                 <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Delivered, bounce rate (keep under 3%), replies, positive replies</td>
                             </tr>
-                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
                                 <td class="px-gutter-md py-3 font-body text-label-lg text-light-on-surface whitespace-nowrap">Posts</td>
                                 <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Reach, saves, comments, link clicks</td>
                             </tr>
-                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
                                 <td class="px-gutter-md py-3 font-body text-label-lg text-light-on-surface whitespace-nowrap">Boost</td>
                                 <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Spend, cost per click, forms completed</td>
                             </tr>
-                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
                                 <td class="px-gutter-md py-3 font-body text-label-lg text-light-on-surface whitespace-nowrap">Blogs &amp; AI</td>
-                                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Search Console impressions &amp; clicks, AI visibility checks</td>
+                                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Search Console impressions and clicks, posts published, AI mentions in monthly checks</td>
                             </tr>
-                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
                                 <td class="px-gutter-md py-3 font-body text-label-lg text-light-on-surface whitespace-nowrap">Landing page</td>
                                 <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Visitors to forms completed</td>
                             </tr>
-                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
-                                <td class="px-gutter-md py-3 font-body text-label-lg text-light-on-surface whitespace-nowrap">Booking &amp; Sales</td>
-                                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Bookings per 10 forms, calls held, proposals sent, projects won</td>
+                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                                <td class="px-gutter-md py-3 font-body text-label-lg text-light-on-surface whitespace-nowrap">Booking</td>
+                                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Bookings per 10 forms, calls held</td>
+                            </tr>
+                            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                                <td class="px-gutter-md py-3 font-body text-label-lg text-light-on-surface whitespace-nowrap">Sales</td>
+                                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Proposals sent, projects won, cost per win</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </div>
 
+            {{-- Brand-Safe Guardrails (5 cols) --}}
             <div class="lg:col-span-5 flex flex-col gap-gutter-md">
                 <div>
                     <span class="font-label text-label-md text-light-secondary block mb-gutter-xs">BRAND PROTECTION</span>
                     <h2 class="font-headline text-headline-lg text-light-on-surface">Non-negotiable guardrails</h2>
                 </div>
 
-                <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg">
+                <div class="rounded bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
                     <ul class="flex flex-col gap-gutter-md">
                         <li class="flex items-start gap-gutter-sm">
                             <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
@@ -600,126 +524,49 @@
                         </li>
                         <li class="flex items-start gap-gutter-sm">
                             <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
-                            <span class="font-body text-body-sm text-light-on-surface">Verify contact data sourcing compliance before relying on any outreach list.</span>
+                            <span class="font-body text-body-sm text-light-on-surface">Verify where contact databases source their data before relying on any export.</span>
                         </li>
                         <li class="flex items-start gap-gutter-sm">
                             <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
-                            <span class="font-body text-body-sm text-light-on-surface">Never auto-send messages or DMs on Instagram or LinkedIn. Real humans reply.</span>
+                            <span class="font-body text-body-sm text-light-on-surface">Never auto-send messages or DMs on Instagram or LinkedIn. Humans send them.</span>
                         </li>
                         <li class="flex items-start gap-gutter-sm">
                             <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
-                            <span class="font-body text-body-sm text-light-on-surface">Boost only posts that earned organic engagement after 48–72 hours with hard daily caps.</span>
+                            <span class="font-body text-body-sm text-light-on-surface">Boost only posts that already earned real organic engagement after 48–72 hours.</span>
                         </li>
                         <li class="flex items-start gap-gutter-sm">
                             <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
-                            <span class="font-body text-body-sm text-light-on-surface">Review every article for factual accuracy—never invent statistics or client claims.</span>
+                            <span class="font-body text-body-sm text-light-on-surface">Set a hard daily spending cap for every boost before a single pound is spent.</span>
+                        </li>
+                        <li class="flex items-start gap-gutter-sm">
+                            <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                            <span class="font-body text-body-sm text-light-on-surface">Review every AI-drafted blog for accuracy—never invent statistics, clients, or testimonials.</span>
                         </li>
                     </ul>
                 </div>
             </div>
+
         </div>
     </div>
 </section>
 
-{{-- 7. FREQUENTLY ASKED QUESTIONS --}}
-<section class="border-b border-light-outline-variant bg-light-surface-container-lowest">
-    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section">
-        <div class="max-w-3xl mx-auto">
-            <div class="mb-gutter-lg">
-                <span class="font-label text-label-md text-light-primary block mb-gutter-xs">COMMON QUESTIONS</span>
-                <h2 class="font-headline text-headline-lg text-light-on-surface">Frequently Asked Questions</h2>
-                <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Straightforward answers for business owners and decision-makers.</p>
-            </div>
-
-            @php
-                $faqs = [
-                    [
-                        'q' => 'Do I need technical or marketing knowledge to work with Nexteck?',
-                        'a' => 'No. We explain every recommendation in plain English, agree on priorities with you upfront, and handle the technical setup across outreach, website structure, forms, and performance tracking.',
-                        'open' => true,
-                    ],
-                    [
-                        'q' => 'How is Nexteck different from a traditional marketing agency?',
-                        'a' => 'Instead of running disconnected social posts or isolated email blasts, Nexteck connects outbound outreach, helpful inbound content, search and AI visibility, and website conversion into one measurable business growth system.',
-                        'open' => false,
-                    ],
-                    [
-                        'q' => 'What happens during the Free Technology Audit?',
-                        'a' => 'We review your website speed, search and AI readability, lead capture forms, marketing opportunities, and manual workflow bottlenecks. You receive clear, practical takeaways on a 30-minute walkthrough call — with zero obligation.',
-                        'open' => false,
-                    ],
-                    [
-                        'q' => 'Does Nexteck guarantee top Google rankings or AI search mentions?',
-                        'a' => 'No. Nobody can honestly guarantee search rankings or AI citations. What we do is put strong technical foundations, clear buyer-focused answers, and structured data in place so search engines and AI assistants can understand your business accurately.',
-                        'open' => false,
-                    ],
-                    [
-                        'q' => 'Who approves emails and social media posts before they go live?',
-                        'a' => 'You do. Every outreach message, social post, article, and promotional budget goes through your review and approval before anything is sent or published.',
-                        'open' => false,
-                    ],
-                ];
-            @endphp
-
-            <div class="nx-faq-group flex flex-col gap-gutter-sm">
-                @foreach ($faqs as $idx => $faq)
-                    <div class="rounded border border-light-outline-variant bg-light-surface">
-                        <h3>
-                            <button type="button"
-                                    class="nx-faq-btn w-full px-gutter-md lg:px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left"
-                                    aria-expanded="{{ $faq['open'] ? 'true' : 'false' }}"
-                                    data-faq-target="home-faq-{{ $idx }}">
-                                <span class="font-headline text-headline-sm text-light-on-surface">{{ $faq['q'] }}</span>
-                                <span class="nx-faq-icon material-symbols-outlined text-title-md text-light-primary shrink-0 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
-                            </button>
-                        </h3>
-                        <div id="home-faq-{{ $idx }}" class="{{ $faq['open'] ? '' : 'hidden' }} px-gutter-md lg:px-gutter-lg pb-gutter-md pt-gutter-xs border-t border-light-outline-variant bg-light-surface-container-lowest">
-                            <p class="font-body text-body-md text-light-on-surface-variant">{{ $faq['a'] }}</p>
-                        </div>
-                    </div>
-                @endforeach
-            </div>
-        </div>
-    </div>
-</section>
-
-{{-- 8. CONVERSION / AUDIT BOOKING SECTION --}}
+{{-- 7. CONVERSION / AUDIT & DEMO BOOKING SECTION (Dynamic Laravel Form) --}}
 <section id="book-audit" class="bg-light-surface">
     <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
             <div class="lg:col-span-5 flex flex-col gap-gutter-md">
-                <span class="font-label text-label-md text-light-primary">START WITH CLARITY</span>
+                <span class="font-label text-label-md text-light-primary">START WITH ONE CONVERSION PAGE</span>
                 <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
-                    Request your Free Technology Audit.
+                    Book your 30-minute audit or Nexteck demo.
                 </h2>
                 <p class="font-body text-body-md text-light-on-surface-variant">
-                    Before investing in ads or complex software, get a plain-English review of your website, digital presence, lead flow, and automation opportunities—followed by a 30-minute walkthrough.
+                    Every Nexteck track points to a focused conversion page like this one. Share your team size and biggest bottleneck—Nexteck prepares the brief and our team reviews it with you live.
                 </p>
-
-                <div class="grid grid-cols-2 gap-gutter-sm">
-                    <div class="p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm text-light-on-surface flex items-center gap-gutter-xs">
-                        <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">speed</span>
-                        <span>Website Performance</span>
-                    </div>
-                    <div class="p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm text-light-on-surface flex items-center gap-gutter-xs">
-                        <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">public</span>
-                        <span>Search &amp; AI Visibility</span>
-                    </div>
-                    <div class="p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm text-light-on-surface flex items-center gap-gutter-xs">
-                        <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">filter_alt</span>
-                        <span>Lead Capture Gaps</span>
-                    </div>
-                    <div class="p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm text-light-on-surface flex items-center gap-gutter-xs">
-                        <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">memory</span>
-                        <span>Automation Ops</span>
-                    </div>
-                </div>
-
                 <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-md">
                     <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">schedule</span>
                     <div>
-                        <p class="font-body text-label-lg text-light-on-surface">1-business-day turnaround</p>
-                        <p class="font-body text-body-sm text-light-on-surface-variant">Covered by mutual UK GDPR &amp; NDA standards.</p>
+                        <p class="font-body text-label-lg text-light-on-surface">5-minute response standard</p>
+                        <p class="font-body text-body-sm text-light-on-surface-variant">Instant confirmation &amp; 30-minute review booking.</p>
                     </div>
                 </div>
             </div>
@@ -734,50 +581,44 @@
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                         <div class="flex flex-col gap-gutter-xs">
-                            <label for="home_audit_name" class="font-body text-label-lg text-light-on-surface">Full name <span class="text-light-primary">*</span></label>
-                            <input id="home_audit_name" name="name" type="text" required value="{{ old('name') }}" placeholder="Alex Morgan"
-                                   class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                            <label for="lead-name" class="font-body text-label-lg text-light-on-surface">Full name <span class="text-light-primary">*</span></label>
+                            <input id="lead-name" name="name" type="text" required value="{{ old('name') }}" placeholder="Alex Morgan" class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
                             <span class="nx-invalid-msg font-body text-body-sm text-light-error">Please enter your full name.</span>
                         </div>
                         <div class="flex flex-col gap-gutter-xs">
-                            <label for="home_audit_email" class="font-body text-label-lg text-light-on-surface">Business email <span class="text-light-primary">*</span></label>
-                            <input id="home_audit_email" name="email" type="email" required value="{{ old('email') }}" placeholder="alex@company.co.uk"
-                                   class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
-                            <span class="nx-invalid-msg font-body text-body-sm text-light-error">Please enter a valid business email.</span>
+                            <label for="lead-email" class="font-body text-label-lg text-light-on-surface">Work email <span class="text-light-primary">*</span></label>
+                            <input id="lead-email" name="email" type="email" required value="{{ old('email') }}" placeholder="alex@company.co.uk" class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                            <span class="nx-invalid-msg font-body text-body-sm text-light-error">Please enter a valid work email.</span>
                         </div>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                         <div class="flex flex-col gap-gutter-xs">
-                            <label for="home_audit_company" class="font-body text-label-lg text-light-on-surface">Company name <span class="text-light-primary">*</span></label>
-                            <input id="home_audit_company" name="company_name" type="text" required value="{{ old('company_name') }}" placeholder="Your company Ltd"
-                                   class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                            <label for="lead-company" class="font-body text-label-lg text-light-on-surface">Company name <span class="text-light-primary">*</span></label>
+                            <input id="lead-company" name="company_name" type="text" required value="{{ old('company_name') }}" placeholder="Hartwell Logistics Ltd" class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
                             <span class="nx-invalid-msg font-body text-body-sm text-light-error">Please enter your company name.</span>
                         </div>
                         <div class="flex flex-col gap-gutter-xs">
-                            <label for="home_audit_website" class="font-body text-label-lg text-light-on-surface">Website URL <span class="text-light-primary">*</span></label>
-                            <input id="home_audit_website" name="website" type="text" required value="{{ old('website') }}" placeholder="https://yourcompany.co.uk"
-                                   class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                            <label for="lead-website" class="font-body text-label-lg text-light-on-surface">Website URL <span class="text-light-primary">*</span></label>
+                            <input id="lead-website" name="website" type="text" required value="{{ old('website') }}" placeholder="https://company.co.uk" class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
                             <span class="nx-invalid-msg font-body text-body-sm text-light-error">Please enter your website URL.</span>
                         </div>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                         <div class="flex flex-col gap-gutter-xs">
-                            <label for="home_audit_industry" class="font-body text-label-lg text-light-on-surface">Industry <span class="text-light-primary">*</span></label>
-                            <select id="home_audit_industry" name="industry" required
-                                    class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                            <label for="lead-industry" class="font-body text-label-lg text-light-on-surface">Industry <span class="text-light-primary">*</span></label>
+                            <select id="lead-industry" name="industry" required class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
                                 <option value="">Select industry...</option>
                                 @foreach (config('nexteck.industries') as $industry)
                                     <option value="{{ $industry }}" @selected(old('industry') === $industry)>{{ $industry }}</option>
                                 @endforeach
                             </select>
-                            <span class="nx-invalid-msg font-body text-body-sm text-light-error">Please choose your industry.</span>
+                            <span class="nx-invalid-msg font-body text-body-sm text-light-error">Please select your industry.</span>
                         </div>
                         <div class="flex flex-col gap-gutter-xs">
-                            <label for="home_audit_size" class="font-body text-label-lg text-light-on-surface">Company size <span class="text-light-primary">*</span></label>
-                            <select id="home_audit_size" name="company_size" required
-                                    class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                            <label for="lead-size" class="font-body text-label-lg text-light-on-surface">Company size <span class="text-light-primary">*</span></label>
+                            <select id="lead-size" name="company_size" required class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
                                 <option value="">Select company size...</option>
                                 @foreach (config('nexteck.company_sizes') as $size)
                                     <option value="{{ $size }}" @selected(old('company_size') === $size)>{{ $size }}</option>
@@ -788,18 +629,15 @@
                     </div>
 
                     <div class="flex flex-col gap-gutter-xs">
-                        <label for="home_audit_challenge" class="font-body text-label-lg text-light-on-surface">Biggest lead or technology bottleneck <span class="text-light-primary">*</span></label>
-                        <textarea id="home_audit_challenge" name="main_challenge" rows="3" required minlength="8"
-                                  placeholder="What is holding back your leads, website conversions, or team workflows?"
-                                  class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">{{ old('main_challenge') }}</textarea>
-                        <span class="nx-invalid-msg font-body text-body-sm text-light-error">Please describe your main challenge (at least 8 characters).</span>
+                        <label for="lead-bottleneck" class="font-body text-label-lg text-light-on-surface">Biggest lead generation bottleneck <span class="text-light-primary">*</span></label>
+                        <textarea id="lead-bottleneck" name="main_challenge" rows="3" required minlength="8" placeholder="e.g., Outbound feels generic and risks our brand tone, or social posts aren't converting into booked calls..." class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">{{ old('main_challenge') }}</textarea>
+                        <span class="nx-invalid-msg font-body text-body-sm text-light-error">Please describe your bottleneck (at least 8 characters).</span>
                     </div>
 
                     <div class="pt-gutter-xs flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
-                        <button type="submit" data-loading-text="Submitting Request..."
+                        <button type="submit" data-loading-text="Submitting Brief..."
                                 class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
-                            <span class="font-body text-label-lg">Request My Free Technology Audit</span>
-                            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                            <span class="font-body text-label-lg">Unlock 30-min booking link</span>
                         </button>
                         <span class="font-label text-label-sm text-light-on-surface-variant">NO SPAM · HUMAN REVIEWED</span>
                     </div>
@@ -813,7 +651,7 @@
 @push('scripts')
 <script>
 (function () {
-    // Hero Live Gate Preview toggle
+    // Hero Live Gate toggle
     var heroApproveBtn = document.getElementById('hero-approve-btn');
     var heroGateBadge = document.getElementById('hero-gate-badge');
     var heroApproveLabel = document.getElementById('hero-approve-label');
@@ -829,86 +667,86 @@
             } else {
                 heroGateBadge.textContent = 'AWAITING HUMAN GATE';
                 heroGateBadge.className = 'inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm';
-                heroApproveLabel.textContent = 'Approve & queue 4-step sequence';
+                heroApproveLabel.textContent = 'Approve & queue sequence';
             }
         });
     }
 
-    // 3-Track Engine Interactive Blueprint
+    // 3-Track Engine Data (Exact Figma Structure + Nexteck Content)
     var trackData = {
         a: [
             {
                 code: 'TRACK A · STEP 01',
                 gate: 'AI + HUMAN',
                 title: 'Define the target and offer',
-                summary: 'Profile ideal UK/international SMEs, decision-maker titles, and frame your Free Technology Audit offer.',
-                ai: 'Maps industry pain points, company headcount bands, and structures the audit positioning.',
-                human: 'You confirm the Ideal Customer Profile criteria and offer angle before any list is pulled.',
+                summary: 'UK SMEs, 10–100 staff, founders and directors in one sector. Offer: free technology audit.',
+                ai: 'Nexteck maps sector pain points and structures the free 30-minute technology audit positioning.',
+                human: 'You confirm the ICP criteria, sector focus, and offer framing before any list is pulled.',
                 metric: '1 focused sector / campaign'
             },
             {
                 code: 'TRACK A · STEP 02',
                 gate: 'VERIFIED DATA',
-                title: 'Pull verified corporate contacts',
-                summary: 'Build clean corporate decision-maker lists (never generic info@ inboxes) and verify deliverability.',
-                ai: 'Filters by seniority and verifies email syntax/MX records; pauses immediately if bounce approaches 3%.',
-                human: 'You verify data compliance and approve the target company list before outreach starts.',
-                metric: 'Keep bounce rate < 3%'
+                title: 'Pull verified contacts',
+                summary: 'Search the 5M+ contacts database and export about 300 corporate contacts as CSV.',
+                ai: 'Filters by headcount, UK geography, and decision-maker seniority; excludes personal emails.',
+                human: 'Verify data sourcing compliance before relying on the export.',
+                metric: '~300 corporate CSV contacts'
             },
             {
                 code: 'TRACK A · STEP 03',
                 gate: 'BRAND VOICE',
                 title: 'Score, tier and personalise',
-                summary: 'Top-fit Tier-1 accounts receive custom research; wider groups receive tailored sector messaging.',
-                ai: 'Reviews public websites for obvious technology friction and drafts concise, polite audit invitations.',
-                human: 'You review tone, claims, and personalisation accuracy so nothing sounds automated or generic.',
+                summary: 'Top tier gets full personalisation, the rest get sector-level messages.',
+                ai: 'Scores each account and drafts tailored hooks for Tier 1 plus clean sector copy for Tier 2.',
+                human: 'You review tone, claims, and personalisation accuracy so nothing sounds robotic.',
                 metric: 'Tier 1: 1-to-1 · Tier 2: Sector'
             },
             {
                 code: 'TRACK A · STEP 04',
                 gate: 'YOU APPROVE',
                 title: 'Send the 4-touch sequence',
-                summary: 'Four polite touches over two weeks from a separate warmed-up domain with instant opt-out.',
-                ai: 'Schedules throttled follow-ups and categorises replies immediately so warm leads never wait.',
-                human: 'Zero messages leave until you click Approve. Replies route directly to your team.',
-                metric: '4 touches · 14-day cadence'
+                summary: 'Four touches over about two weeks from a separate, warmed-up domain.',
+                ai: 'Schedules four concise follow-ups with mandatory opt-out links and domain throttling.',
+                human: 'Zero messages leave until you click Approve. Replies route straight to your inbox.',
+                metric: 'Keep bounce rate < 3%'
             }
         ],
         b: [
             {
                 code: 'TRACK B · STEP 01',
-                gate: 'REAL INSIGHTS',
-                title: 'Draft two posts per week',
-                summary: 'Built from genuine audit findings, automation examples, and everyday buyer questions.',
-                ai: 'Turns anonymised discovery insights into LinkedIn document carousels and Instagram scripts.',
-                human: 'You confirm every example reflects real work—never fabricated claims or generic fluff.',
+                gate: 'AI DRAFTS',
+                title: 'Draft two posts a week',
+                summary: 'Built from real audit findings, automation examples and common mistakes.',
+                ai: 'Turns anonymised discovery call insights into Instagram scripts/carousels and LinkedIn documents.',
+                human: 'You check that every example reflects real client work—zero invented stats.',
                 metric: '2 high-signal posts / week'
             },
             {
                 code: 'TRACK B · STEP 02',
                 gate: 'YOU APPROVE',
-                title: 'Publish to LinkedIn & Instagram',
-                summary: 'Consistent weekly publishing with clear CTAs pointing to your Free Technology Audit page.',
-                ai: 'Formats captions, carousel slides, and tracking links cleanly across both platforms.',
-                human: 'You approve and publish; real humans handle comments and DMs—zero automated spam DMs.',
+                title: 'Publish to Instagram & LinkedIn',
+                summary: 'Short videos and carousels on Instagram, document and text posts on LinkedIn.',
+                ai: 'Formats aspect ratios, captions, and bio/link CTAs pointing to the audit landing page.',
+                human: 'You publish and handle all comments/DMs manually—never auto-DM.',
                 metric: '0 automated DMs'
             },
             {
                 code: 'TRACK B · STEP 03',
-                gate: '48–72H PICK',
-                title: 'Isolate organic winners',
-                summary: 'After 48–72 hours, compare saves, comments, shares, and link clicks to find the winner.',
-                ai: 'Scores posts by high-intent saves and clicks rather than vanity impressions.',
-                human: 'You confirm the winning post that best represents your brand voice.',
+                gate: 'DATA PICK',
+                title: 'Pick the winner',
+                summary: 'After 48–72 hours, compare saves, comments, shares and link clicks.',
+                ai: 'Ranks posts by high-intent engagement (saves and clicks, not vanity impressions).',
+                human: 'You confirm the winning post that best represents your brand.',
                 metric: '48–72h evaluation window'
             },
             {
                 code: 'TRACK B · STEP 04',
-                gate: 'CAPPED SPEND',
-                title: 'Boost only proven posts',
-                summary: 'Put a small, human-capped daily budget behind proven winners aimed at business owners.',
-                ai: 'Tracks cost per click and audit form completions back to the boosted post.',
-                human: 'You set a hard spending cap before any boost runs. Unproven posts never get ad spend.',
+                gate: 'YOU APPROVE SPEND',
+                title: 'Promote only the proven post',
+                summary: 'Small daily budget for 5–7 days, aimed at UK business owners.',
+                ai: 'Configures UK SME targeting and tracks cost per click to form completion.',
+                human: 'You set a hard spending cap before the boost starts. Never boost unproven posts.',
                 metric: '5–7 day capped boost'
             }
         ],
@@ -916,76 +754,76 @@
             {
                 code: 'TRACK C · STEP 01',
                 gate: 'FOUNDATIONS',
-                title: 'Fix technical SEO foundations',
-                summary: 'Fast, mobile-friendly server-rendered pages with one dedicated page per service and intent.',
-                ai: 'Audits canonical tags, XML sitemap, page speed, and internal topic links.',
-                human: 'You approve service positioning and factual business claims.',
-                metric: '1 page per service & intent'
+                title: 'Fix the foundations',
+                summary: 'Fast, crawlable pages with one dedicated page per service and sector.',
+                ai: 'Audits page speed, internal links, and missing service/sector landing pages.',
+                human: 'You approve site structure changes so brand positioning stays sharp.',
+                metric: '1 page per service & sector'
             },
             {
                 code: 'TRACK C · STEP 02',
                 gate: 'AEO & GEO',
-                title: 'Make pages AI-readable',
-                summary: '40–60 word direct answers and Organization, Service, FAQPage, and HowTo JSON-LD schema.',
-                ai: 'Generates structured schema graphs and answer-first summaries for Google and AI assistants.',
-                human: 'You verify technical and commercial accuracy before publishing.',
-                metric: 'Unified JSON-LD entity graph'
+                title: 'Make pages readable by AI',
+                summary: 'Structured data and plain-answer formatting that search and AI assistants parse.',
+                ai: 'Generates schema markup and answer-first FAQ blocks for search engines and LLMs.',
+                human: 'You verify technical accuracy before publishing.',
+                metric: 'Structured schema + plain answers'
             },
             {
                 code: 'TRACK C · STEP 03',
                 gate: 'YOU APPROVE',
-                title: 'Publish buyer-focused guides',
-                summary: 'Helpful 400–800 word articles answering real buyer questions, cost guides, and checklists.',
-                ai: 'Drafts clear, plain-English guides structured for Search Experience Optimization (SXO).',
-                human: 'Mandatory accuracy review—zero keyword stuffing and zero invented statistics.',
+                title: 'Draft the daily blog',
+                summary: 'One real buyer question per post, 400–800 words, answer first.',
+                ai: 'Drafts concise, answer-first articles grounded in real buyer questions.',
+                human: 'Mandatory accuracy review—never invent statistics, clients, or testimonials.',
                 metric: '400–800 words · Answer first'
             },
             {
                 code: 'TRACK C · STEP 04',
-                gate: 'HONEST TRACKING',
-                title: 'Monitor Search & AI visibility',
-                summary: 'Track Search Console impressions/clicks, GA4 conversions, and monthly AI mention checks.',
-                ai: 'Compiles Search Console and conversion telemetry without unrealistic ranking promises.',
-                human: 'Reviews monthly visibility trends to prioritise next month’s buyer guides.',
-                metric: 'GSC + Bing + GA4 ready'
+                gate: 'COMPOUNDING',
+                title: 'Publish, share, measure',
+                summary: 'Publish, submit to Search Console, share excerpts, then test in AI assistants.',
+                ai: 'Tracks Search Console impressions, clicks, and monthly AI-assistant citation checks.',
+                human: 'Reviews monthly AI visibility trends to guide next month’s topics.',
+                metric: 'Monthly AI citation checks'
             }
         ],
         d: [
             {
                 code: 'CONVERT · STEP 01',
                 gate: 'SINGLE FUNNEL',
-                title: 'Focused audit landing page',
-                summary: 'Every channel points to one distraction-free Technology Audit or Contact form.',
-                ai: 'Captures company size, industry, website URL, and main bottleneck with instant validation.',
-                human: 'You control qualification fields and service offerings.',
+                title: 'Free technology audit page',
+                summary: 'One short form: name, work email, company size and biggest bottleneck.',
+                ai: 'Captures structured lead context from all three tracks on one focused page.',
+                human: 'You control the offer and qualification fields.',
                 metric: 'Visitors -> forms completed'
             },
             {
                 code: 'CONVERT · STEP 02',
-                gate: 'FAST RESPONSE',
-                title: 'Instant acknowledgement & alert',
-                summary: 'Immediate confirmation email to the lead and structured alert to your consulting inbox.',
-                ai: 'Logs submission securely, prevents duplicates, and prepares a pre-call diagnostic summary.',
-                human: 'Your team follows up promptly within one business day (or < 5 minutes for priority leads).',
-                metric: 'Immediate acknowledgement'
+                gate: 'INSTANT BOOKING',
+                title: 'Book a 30-minute review',
+                summary: 'Booking link appears straight after the form, with confirmation and reminders.',
+                ai: 'Triggers instant calendar routing and reminders; respond within 5 minutes for peak conversion.',
+                human: 'Receives instant notification for high-fit SMEs.',
+                metric: '< 5 min response target'
             },
             {
                 code: 'CONVERT · STEP 03',
-                gate: 'PRE-CALL BRIEF',
-                title: '30-minute audit walkthrough',
-                summary: 'Plain-English review of website speed, search clarity, lead leaks, and workflow bottlenecks.',
-                ai: 'Organises website observations and call notes into a structured discussion agenda.',
-                human: 'You lead the conversation, build trust, and quantify the cost of bottlenecks.',
-                metric: '30-min structured walkthrough'
+                gate: 'AI BRIEFING',
+                title: 'Prepare the call',
+                summary: 'Summarise the lead’s answers and draft the first reply and call notes.',
+                ai: 'Produces a 1-page pre-call brief from the form answers and company context.',
+                human: 'You review the brief in 2 minutes before stepping onto the call.',
+                metric: 'Bookings per 10 forms'
             },
             {
                 code: 'CONVERT · STEP 04',
-                gate: 'WEEKLY LOOP',
-                title: 'Clear proposal & weekly tuning',
-                summary: 'Deliver a clear one-page next step and feed call outcomes back into weekly channel reviews.',
-                ai: 'Highlights which outreach angles, posts, and search pages drove qualified calls.',
-                human: 'Approves fixed-scope proposals and weekly messaging refinements.',
-                metric: 'Proposals sent & won'
+                gate: 'HUMAN CLOSE',
+                title: 'Discovery call and audit',
+                summary: 'Quantify the cost of the problem, then offer the fixed-price next step.',
+                ai: 'Logs call outcomes into the Weekly Review Loop to sharpen next week’s messaging.',
+                human: 'You lead the human conversation, build trust, and close the engagement.',
+                metric: 'Proposals sent & cost per win'
             }
         ]
     };
@@ -1066,10 +904,11 @@
             tabButtons.forEach(function (b) {
                 var selected = b === btn;
                 b.setAttribute('aria-selected', selected ? 'true' : 'false');
+                b.setAttribute('tabindex', selected ? '0' : '-1');
                 if (selected) {
-                    b.className = 'track-tab px-3 sm:px-gutter-md py-2 sm:py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant transition-colors duration-state-change ease-state-change text-left sm:text-center';
+                    b.className = 'track-tab px-2 sm:px-gutter-md py-2 sm:py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant transition-colors duration-state-change ease-state-change';
                 } else {
-                    b.className = 'track-tab px-3 sm:px-gutter-md py-2 sm:py-2.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change text-left sm:text-center';
+                    b.className = 'track-tab px-2 sm:px-gutter-md py-2 sm:py-2.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change';
                 }
             });
             renderTrack(track);
@@ -1078,7 +917,7 @@
 
     renderTrack('a');
 
-    // Weekly Review Loop toggle
+    // Weekly Loop Simulator
     var weekButtons = document.querySelectorAll('.week-toggle');
     var loopReply = document.getElementById('loop-reply');
     var loopBounce = document.getElementById('loop-bounce');
@@ -1092,7 +931,7 @@
                 if (b === btn) {
                     b.className = 'week-toggle flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change';
                 } else {
-                    b.className = 'week-toggle flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg transition-colors duration-state-change ease-state-change';
+                    b.className = 'week-toggle flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-body text-label-lg transition-colors duration-state-change ease-state-change';
                 }
             });
             if (week === '4') {

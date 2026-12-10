@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\Contact;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Validation\Rule;
@@ -37,7 +38,7 @@ class ContactManagementController extends Controller
         ]);
     }
 
-    public function update(Request $request, Contact $contact): RedirectResponse
+    public function update(Request $request, Contact $contact): RedirectResponse|JsonResponse
     {
         $validated = $request->validate([
             'status' => ['required', 'string', Rule::in(config('nexteck.statuses'))],
@@ -45,6 +46,14 @@ class ContactManagementController extends Controller
         ]);
 
         $contact->update($validated);
+
+        if ($request->expectsJson()) {
+            return response()->json([
+                'ok' => true,
+                'id' => $contact->id,
+                'status' => $contact->status,
+            ]);
+        }
 
         return redirect()
             ->route('admin.contacts.show', $contact)

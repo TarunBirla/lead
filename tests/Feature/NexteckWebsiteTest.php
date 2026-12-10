@@ -236,6 +236,23 @@ class NexteckWebsiteTest extends TestCase
             'status' => 'Contacted',
         ]);
 
+        // Dynamic AJAX status update from Dashboard Approval Queue
+        $this->actingAs($admin)->patchJson("/admin/contacts/{$contact->id}", [
+            'status' => 'Converted',
+        ])->assertOk()->assertJson([
+            'ok' => true,
+            'id' => $contact->id,
+            'status' => 'Converted',
+        ]);
+
+        $this->actingAs($admin)->patchJson("/admin/audit-requests/{$audit->id}", [
+            'status' => 'Converted',
+        ])->assertOk()->assertJson([
+            'ok' => true,
+            'id' => $audit->id,
+            'status' => 'Converted',
+        ]);
+
         $csvContacts = $this->actingAs($admin)->get('/admin/contacts/export');
         $csvContacts->assertOk();
         $this->assertStringContainsString('text/csv', (string) $csvContacts->headers->get('Content-Type'));

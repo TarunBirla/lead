@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\TechnologyAuditRequest;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Validation\Rule;
@@ -37,7 +38,7 @@ class AuditRequestManagementController extends Controller
         ]);
     }
 
-    public function update(Request $request, TechnologyAuditRequest $auditRequest): RedirectResponse
+    public function update(Request $request, TechnologyAuditRequest $auditRequest): RedirectResponse|JsonResponse
     {
         $validated = $request->validate([
             'status' => ['required', 'string', Rule::in(config('nexteck.statuses'))],
@@ -45,6 +46,14 @@ class AuditRequestManagementController extends Controller
         ]);
 
         $auditRequest->update($validated);
+
+        if ($request->expectsJson()) {
+            return response()->json([
+                'ok' => true,
+                'id' => $auditRequest->id,
+                'status' => $auditRequest->status,
+            ]);
+        }
 
         return redirect()
             ->route('admin.audits.show', $auditRequest)

@@ -69,13 +69,46 @@ class DashboardController extends Controller
         $recentContacts = Contact::latest()->take(6)->get();
         $recentAudits = TechnologyAuditRequest::latest()->take(6)->get();
 
+        $approvalQueue = collect()
+            ->merge($recentContacts->map(function (Contact $contact) {
+                return [
+                    'id' => $contact->id,
+                    'type' => 'contact',
+                    'track_label' => 'CONTACT ENQUIRY · ' . strtoupper($contact->service),
+                    'title' => $contact->name . ' — ' . $contact->company_name,
+                    'summary' => $contact->message,
+                    'meta_right' => $contact->email . ' · ' . ($contact->created_at?->diffForHumans() ?? 'Just now'),
+                    'status' => $contact->status,
+                    'show_url' => route('admin.contacts.show', $contact),
+                    'update_url' => route('admin.contacts.update', $contact),
+                    'sort_at' => $contact->created_at?->timestamp ?? 0,
+                ];
+            }))
+            ->merge($recentAudits->map(function (TechnologyAuditRequest $audit) {
+                return [
+                    'id' => $audit->id,
+                    'type' => 'audit',
+                    'track_label' => 'AUDIT REQUEST · ' . strtoupper($audit->industry),
+                    'title' => $audit->company_name . ' (' . $audit->company_size . ')',
+                    'summary' => $audit->main_challenge,
+                    'meta_right' => $audit->name . ' · ' . ($audit->created_at?->diffForHumans() ?? 'Just now'),
+                    'status' => $audit->status,
+                    'show_url' => route('admin.audits.show', $audit),
+                    'update_url' => route('admin.audits.update', $audit),
+                    'sort_at' => $audit->created_at?->timestamp ?? 0,
+                ];
+            }))
+            ->sortByDesc('sort_at')
+            ->values();
+
         return view('admin.dashboard', compact(
             'metrics',
             'pipeline',
             'topServices',
             'topIndustries',
             'recentContacts',
-            'recentAudits'
+            'recentAudits',
+            'approvalQueue'
         ));
     }
 }
