@@ -23,7 +23,7 @@
         ['label' => 'Services', 'url' => route('how-it-works')],
         ['label' => 'Inbound Marketing', 'url' => route('inbound')],
     ],
-    'eyebrow' => 'INBOUND MARKETING',
+    'eyebrow' => 'TRACK B · INBOUND MARKETING',
     'title' => 'Attract Potential Customers Who Find and Trust You Naturally',
     'description' => 'Turn real business insights into LinkedIn posts, Instagram reels, and helpful guides that bring qualified decision-makers to your website week after week.',
     'primaryText' => 'Book Free Technology Audit',
@@ -34,131 +34,111 @@
     'imageAlt' => 'Marketing team planning social media content and reviewing engagement analytics',
     'badgeTitle' => 'Content That Compounds',
     'badgeSubtitle' => 'Built around real customer questions',
-    'badgeIcon' => 'bi-megaphone',
 ])
 
-<section class="section-pad">
-    <div class="container">
-        <div class="row justify-content-center text-center mb-5" data-aos="fade-up">
-            <div class="col-lg-9">
-                <span class="nx-eyebrow mb-3">WHAT IS INBOUND MARKETING?</span>
-                <h2 class="nx-section-title mb-3">Earn Attention by Being Genuinely Useful</h2>
-                <p class="nx-lead mb-0">
-                    Inbound marketing means publishing clear, honest answers to the exact problems your buyers are trying to solve — so instead of chasing everyone, interested business owners discover your expertise and come to you.
-                </p>
-            </div>
+{{-- Overview + Core Principles --}}
+<section class="border-b border-light-outline-variant bg-light-surface">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section flex flex-col gap-gutter-xl">
+        <div class="max-w-3xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-primary">WHAT IS INBOUND MARKETING?</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface">Earn Attention by Being Genuinely Useful</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant">
+                Inbound marketing means publishing clear, honest answers to the exact problems your buyers are trying to solve — so instead of chasing everyone, interested business owners discover your expertise and come to you.
+            </p>
         </div>
 
-        <div class="nx-diagram-frame mb-5" data-aos="fade-up">
-            <img src="{{ asset('assets/images/illustrations/inbound-flywheel.svg') }}" alt="Inbound Marketing flow from helpful content to LinkedIn and Instagram to website traffic and audit enquiries" loading="lazy">
-        </div>
-
-        <div class="row g-4">
-            <div class="col-lg-6" data-aos="fade-up">
-                <div class="nx-card">
-                    <div class="nx-icon-box"><i class="bi bi-chat-square-text"></i></div>
-                    <h3 class="nx-card-title mb-2">Customer-Focused Content</h3>
-                    <p class="text-secondary mb-3">We do not post vague motivational quotes. Every post is built from practical audit findings, real process improvements, cost comparisons, and mistakes business owners want to avoid.</p>
-                    <div class="nx-example-box small">
-                        <strong>Example Topic:</strong> "3 simple reasons B2B website enquiries drop off before anyone books a call — and how to fix them in an afternoon."
-                    </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                    <span class="font-label text-label-sm text-light-primary">01 · REAL EXAMPLES</span>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">Customer-Focused Content</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant">
+                        We do not post vague motivational quotes. Every post is built from practical audit findings, real process improvements, cost comparisons, and mistakes business owners want to avoid.
+                    </p>
                 </div>
-            </div>
+                <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant border-l-4 border-l-light-primary">
+                    <span class="font-label text-label-sm text-light-primary block mb-1">EXAMPLE TOPIC</span>
+                    <p class="font-body text-body-sm text-light-on-surface">&#34;3 simple reasons B2B website enquiries drop off before anyone books a call — and how to fix them in an afternoon.&#34;</p>
+                </div>
+            </article>
 
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="80">
-                <div class="nx-card">
-                    <div class="nx-icon-box accent"><i class="bi bi-calendar2-check"></i></div>
-                    <h3 class="nx-card-title mb-2">Consistent Social Media Strategy</h3>
-                    <p class="text-secondary mb-3">Consistency beats intensity. Publishing two strong, thoughtful posts each week builds steady visibility without burning out your team — and only posts that already earn real engagement are ever considered for paid boosting.</p>
-                    <ul class="nx-check-list small mb-0">
-                        <li><i class="bi bi-check2"></i> You approve every post before it goes live</li>
-                        <li><i class="bi bi-check2"></i> Clear call-to-action pointing to your Technology Audit</li>
-                        <li><i class="bi bi-check2"></i> No automated spam DMs — real human replies only</li>
+            <article class="p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                    <span class="font-label text-label-sm text-light-secondary">02 · CONSISTENCY &amp; BOOST GUARD</span>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">Consistent Social Media Strategy</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant">
+                        Publishing two strong, thoughtful posts each week builds steady visibility without burning out your team — and only posts that already earn real organic engagement are ever considered for paid boosting.
+                    </p>
+                </div>
+                <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-secondary">HUMAN SYNERGY CONTROL</span>
+                    <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-surface">
+                        <li>• You approve every post before it goes live</li>
+                        <li>• Clear call-to-action pointing to your Technology Audit</li>
+                        <li>• Zero automated spam DMs — real human replies only</li>
                     </ul>
                 </div>
-            </div>
+            </article>
         </div>
     </div>
 </section>
 
-<section class="section-pad bg-soft">
-    <div class="container">
-        <div class="row g-4">
-            <div class="col-lg-4" data-aos="fade-up">
-                <div class="nx-card">
-                    <div class="nx-icon-box"><i class="bi bi-linkedin"></i></div>
-                    <h3 class="nx-card-title mb-2">LinkedIn Marketing</h3>
-                    <p class="text-secondary mb-0">Document carousels, checklists, and clear written insights designed for company founders, directors, and operations leaders scrolling their daily feed.</p>
-                </div>
-            </div>
-            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="80">
-                <div class="nx-card">
-                    <div class="nx-icon-box accent"><i class="bi bi-instagram"></i></div>
-                    <h3 class="nx-card-title mb-2">Instagram Marketing</h3>
-                    <p class="text-secondary mb-0">Clean visual carousels and short explainer videos that break down business growth concepts in 45–60 seconds with a clear bio link to your audit page.</p>
-                </div>
-            </div>
-            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="160">
-                <div class="nx-card">
-                    <div class="nx-icon-box"><i class="bi bi-play-btn"></i></div>
-                    <h3 class="nx-card-title mb-2">Educational Posts &amp; Videos</h3>
-                    <p class="text-secondary mb-0">Short walkthroughs showing "before and after" workflow clarity so non-technical owners immediately grasp what working with Nexteck feels like.</p>
-                </div>
-            </div>
+{{-- 6 Inbound Capabilities --}}
+<section class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section">
+        <div class="mb-gutter-xl">
+            <span class="font-label text-label-md text-light-primary block mb-gutter-xs">SYNERGY MODULES</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface">Six Inbound &amp; Social Capabilities</h2>
         </div>
 
-        <div class="row g-4 mt-2">
-            <div class="col-lg-4" data-aos="fade-up">
-                <div class="nx-card">
-                    <h3 class="nx-card-title mb-2"><i class="bi bi-graph-up text-primary me-2"></i>Website Traffic</h3>
-                    <p class="text-secondary small mb-0">Bio links, pinned posts, and article excerpts guide curious social media readers onto dedicated service and audit pages on your website.</p>
-                </div>
-            </div>
-            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="80">
-                <div class="nx-card">
-                    <h3 class="nx-card-title mb-2"><i class="bi bi-ui-checks text-primary me-2"></i>Lead Capture</h3>
-                    <p class="text-secondary small mb-0">Instead of sending visitors to a generic homepage, every inbound link leads to a focused Free Technology Audit or Contact form with clear expectations.</p>
-                </div>
-            </div>
-            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="160">
-                <div class="nx-card">
-                    <h3 class="nx-card-title mb-2"><i class="bi bi-bar-chart-line text-primary me-2"></i>Performance Measurement</h3>
-                    <p class="text-secondary small mb-0">After 48–72 hours we compare saves, comments, shares, and link clicks — identifying which topics resonate so future content keeps improving.</p>
-                </div>
-            </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            @php
+                $caps = [
+                    ['tag' => 'PLATFORM · B2B', 'title' => 'LinkedIn Marketing', 'desc' => 'Document carousels, checklists, and clear written insights designed for company founders, directors, and operations leaders scrolling their daily feed.'],
+                    ['tag' => 'PLATFORM · VISUAL', 'title' => 'Instagram Marketing', 'desc' => 'Clean visual carousels and short explainer videos that break down business growth concepts in 45–60 seconds with a clear bio link to your audit page.'],
+                    ['tag' => 'FORMAT · WALKTHROUGHS', 'title' => 'Educational Posts & Videos', 'desc' => 'Short walkthroughs showing "before and after" workflow clarity so non-technical owners immediately grasp what working with Nexteck feels like.'],
+                    ['tag' => 'TRAFFIC · ROUTING', 'title' => 'Website Traffic', 'desc' => 'Bio links, pinned posts, and article excerpts guide curious social media readers onto dedicated service and audit pages on your website.'],
+                    ['tag' => 'FUNNEL · CAPTURE', 'title' => 'Lead Capture', 'desc' => 'Instead of sending visitors to a generic homepage, every inbound link leads to a focused Free Technology Audit or Contact form with clear expectations.'],
+                    ['tag' => '48–72H · MEASUREMENT', 'title' => 'Performance Measurement', 'desc' => 'After 48–72 hours we compare saves, comments, shares, and link clicks — identifying which topics resonate so future content keeps improving.'],
+                ];
+            @endphp
+            @foreach ($caps as $c)
+                <article class="p-gutter-lg rounded bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-sm">
+                    <span class="font-label text-label-sm text-light-primary">{{ $c['tag'] }}</span>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">{{ $c['title'] }}</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">{{ $c['desc'] }}</p>
+                </article>
+            @endforeach
         </div>
     </div>
 </section>
 
-<section class="section-pad">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-9" data-aos="fade-up">
-                <h2 class="nx-section-title text-center mb-4">Inbound Marketing FAQ</h2>
-                <div class="accordion nx-accordion" id="inboundFaq">
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#ifaq1">
-                                How quickly does inbound marketing bring leads?
-                            </button>
-                        </h3>
-                        <div id="ifaq1" class="accordion-collapse collapse show" data-bs-parent="#inboundFaq">
-                            <div class="accordion-body">
-                                Inbound marketing takes longer to gain momentum than direct outbound outreach, typically building trust over weeks and months. That is why Nexteck pairs inbound content with outbound outreach for early conversations.
-                            </div>
-                        </div>
+{{-- Inbound FAQ --}}
+<section class="bg-light-surface">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="font-headline text-headline-lg text-light-on-surface mb-gutter-lg">Inbound Marketing FAQ</h2>
+            <div class="nx-faq-group flex flex-col gap-gutter-sm">
+                <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest">
+                    <h3>
+                        <button type="button" class="nx-faq-btn w-full px-gutter-md lg:px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left" aria-expanded="true" data-faq-target="ib-faq-1">
+                            <span class="font-headline text-headline-sm text-light-on-surface">How quickly does inbound marketing bring leads?</span>
+                            <span class="nx-faq-icon material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">expand_more</span>
+                        </button>
+                    </h3>
+                    <div id="ib-faq-1" class="px-gutter-md lg:px-gutter-lg pb-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+                        <p class="font-body text-body-md text-light-on-surface-variant">Inbound marketing takes longer to gain momentum than direct outbound outreach, typically building trust over weeks and months. That is why Nexteck pairs inbound content with outbound outreach for early conversations.</p>
                     </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ifaq2">
-                                Should we boost every social media post with paid ads?
-                            </button>
-                        </h3>
-                        <div id="ifaq2" class="accordion-collapse collapse" data-bs-parent="#inboundFaq">
-                            <div class="accordion-body">
-                                No. We only recommend putting a small, capped budget behind posts that have already proven strong organic saves, shares, or link clicks — never behind untested content.
-                            </div>
-                        </div>
+                </div>
+                <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest">
+                    <h3>
+                        <button type="button" class="nx-faq-btn w-full px-gutter-md lg:px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left" aria-expanded="false" data-faq-target="ib-faq-2">
+                            <span class="font-headline text-headline-sm text-light-on-surface">Should we boost every social media post with paid ads?</span>
+                            <span class="nx-faq-icon material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">expand_more</span>
+                        </button>
+                    </h3>
+                    <div id="ib-faq-2" class="hidden px-gutter-md lg:px-gutter-lg pb-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+                        <p class="font-body text-body-md text-light-on-surface-variant">No. We only recommend putting a small, capped budget behind posts that have already proven strong organic saves, shares, or link clicks — never behind untested content.</p>
                     </div>
                 </div>
             </div>

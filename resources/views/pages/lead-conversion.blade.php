@@ -23,7 +23,7 @@
         ['label' => 'Services', 'url' => route('how-it-works')],
         ['label' => 'Lead Conversion', 'url' => route('lead-conversion')],
     ],
-    'eyebrow' => 'LEAD CONVERSION',
+    'eyebrow' => 'CONVERT · LEAD CONVERSION',
     'title' => 'Turn Website Interest Into Meaningful Sales Conversations',
     'description' => 'Attracting visitors is only half the job. We help you turn clicks into qualified enquiries, booked discovery calls, clear proposals, and long-term clients.',
     'primaryText' => 'Audit Your Conversion Flow',
@@ -34,68 +34,41 @@
     'imageAlt' => 'Company founder engaged in a productive discovery call in a bright office',
     'badgeTitle' => '7-Stage Conversion Path',
     'badgeSubtitle' => 'Visitor to Customer, clearly mapped',
-    'badgeIcon' => 'bi-funnel',
 ])
 
-<section class="section-pad">
-    <div class="container">
-        <div class="row justify-content-center text-center mb-5" data-aos="fade-up">
-            <div class="col-lg-9">
-                <span class="nx-eyebrow mb-3">THE CONVERSION FUNNEL</span>
-                <h2 class="nx-section-title mb-3">Visitor &rarr; Interest &rarr; Enquiry &rarr; Qualification &rarr; Discovery Call &rarr; Proposal &rarr; Customer</h2>
-                <p class="nx-lead mb-0">
-                    When any link in this chain is slow or confusing, good prospects quietly leave. Here is how Nexteck strengthens every stage.
-                </p>
-            </div>
+<section class="bg-light-surface">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section flex flex-col gap-gutter-xl">
+        <div class="max-w-4xl">
+            <span class="font-label text-label-md text-light-primary block mb-gutter-xs">THE CONVERSION FUNNEL</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface mb-gutter-sm">
+                Visitor &rarr; Interest &rarr; Enquiry &rarr; Qualification &rarr; Discovery Call &rarr; Proposal &rarr; Customer
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant">
+                When any link in this chain is slow or confusing, good prospects quietly leave. Here is how Nexteck strengthens every stage.
+            </p>
         </div>
 
-        <div class="nx-diagram-frame mb-5" data-aos="fade-up">
-            <img src="{{ asset('assets/images/illustrations/conversion-funnel.svg') }}" alt="7-stage lead conversion funnel diagram from Visitor to Customer" loading="lazy">
-        </div>
-
-        <div class="row g-4">
-            <div class="col-md-6 col-lg-4" data-aos="fade-up">
-                <div class="nx-card">
-                    <div class="nx-icon-box"><i class="bi bi-laptop"></i></div>
-                    <h3 class="nx-card-title mb-2">Website Conversion</h3>
-                    <p class="text-secondary small mb-0">Every page answers three immediate questions for a visitor: what you do, who you help, and what helpful step they can take right now.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="60">
-                <div class="nx-card">
-                    <div class="nx-icon-box accent"><i class="bi bi-layout-text-window-reverse"></i></div>
-                    <h3 class="nx-card-title mb-2">Focused Landing Pages</h3>
-                    <p class="text-secondary small mb-0">Email links, social bio links, and search articles direct prospects to a focused Free Technology Audit page — without distracting menus or dead ends.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120">
-                <div class="nx-card">
-                    <div class="nx-icon-box"><i class="bi bi-card-checklist"></i></div>
-                    <h3 class="nx-card-title mb-2">Friction-Free Contact Forms</h3>
-                    <p class="text-secondary small mb-0">Short, clear forms collect only the details needed to prepare a great response — validated properly and acknowledged straight away by email.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4" data-aos="fade-up">
-                <div class="nx-card">
-                    <div class="nx-icon-box"><i class="bi bi-calendar-check"></i></div>
-                    <h3 class="nx-card-title mb-2">Discovery Call Booking</h3>
-                    <p class="text-secondary small mb-0">Smooth scheduling with clear pre-call context so a 30-minute discovery call focuses on solving the customer's bottleneck rather than repeating basics.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="60">
-                <div class="nx-card">
-                    <div class="nx-icon-box accent"><i class="bi bi-filter-circle"></i></div>
-                    <h3 class="nx-card-title mb-2">Lead Qualification</h3>
-                    <p class="text-secondary small mb-0">Understanding company size, industry, and urgency upfront ensures your leadership team spends time on opportunities that genuinely fit.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120">
-                <div class="nx-card">
-                    <div class="nx-icon-box"><i class="bi bi-lightning-charge"></i></div>
-                    <h3 class="nx-card-title mb-2">Fast Follow-Up &amp; Sales Process</h3>
-                    <p class="text-secondary small mb-0">Responding quickly makes a dramatic difference to booking rates. After the call, we send a clear one-page proposal outlining scope, value, and fixed next steps.</p>
-                </div>
-            </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+            @php
+                $stages = [
+                    ['code' => '01 · CLARITY', 'icon' => 'laptop_mac', 'title' => 'Website Conversion', 'desc' => 'Every page answers three immediate questions for a visitor: what you do, who you help, and what helpful step they can take right now.'],
+                    ['code' => '02 · SINGLE FOCUS', 'icon' => 'web', 'title' => 'Focused Landing Pages', 'desc' => 'Email links, social bio links, and search articles direct prospects to a focused Free Technology Audit page — without distracting menus or dead ends.'],
+                    ['code' => '03 · FRICTION-FREE', 'icon' => 'fact_check', 'title' => 'Friction-Free Contact Forms', 'desc' => 'Short, clear forms collect only the details needed to prepare a great response — validated properly and acknowledged straight away by email.'],
+                    ['code' => '04 · SCHEDULING', 'icon' => 'event_available', 'title' => 'Discovery Call Booking', 'desc' => 'Smooth scheduling with clear pre-call context so a 30-minute discovery call focuses on solving the customer\'s bottleneck rather than repeating basics.'],
+                    ['code' => '05 · FIT CHECK', 'icon' => 'filter_alt', 'title' => 'Lead Qualification', 'desc' => 'Understanding company size, industry, and urgency upfront ensures your leadership team spends time on opportunities that genuinely fit.'],
+                    ['code' => '06 · CLOSE', 'icon' => 'bolt', 'title' => 'Fast Follow-Up & Sales Process', 'desc' => 'Responding quickly makes a dramatic difference to booking rates. After the call, we send a clear one-page proposal outlining scope, value, and fixed next steps.'],
+                ];
+            @endphp
+            @foreach ($stages as $s)
+                <article class="p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                        <span class="font-label text-label-sm text-light-primary">{{ $s['code'] }}</span>
+                        <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">{{ $s['icon'] }}</span>
+                    </div>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">{{ $s['title'] }}</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">{{ $s['desc'] }}</p>
+                </article>
+            @endforeach
         </div>
     </div>
 </section>

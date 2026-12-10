@@ -29,9 +29,9 @@
 @section('content')
 @include('partials.hero', [
     'breadcrumbs' => [['label' => 'How It Works', 'url' => route('how-it-works')]],
-    'eyebrow' => 'END-TO-END PROCESS',
+    'eyebrow' => 'HOW NEXTECK WORKS · HUMAN + AI WORKFLOW',
     'title' => 'How the Nexteck Growth System Works From Start to Finish',
-    'description' => 'No black-box retainers or confusing jargon. Every stage has a clear purpose, simple inputs from your team, and a visible next step.',
+    'description' => 'No black-box retainers or confusing jargon. Every stage pairs AI-assisted preparation with mandatory Human Approval Gates—so your team stays in control in 15 minutes a week.',
     'primaryText' => 'Book Your Free Technology Audit',
     'primaryUrl' => route('technology-audit'),
     'secondaryText' => 'Speak With Us',
@@ -40,23 +40,180 @@
     'imageAlt' => 'Nexteck advisor and business owner mapping out a growth journey on a glass whiteboard',
     'badgeTitle' => '9 Clear Stages',
     'badgeSubtitle' => 'Built for non-technical founders & directors',
-    'badgeIcon' => 'bi-signpost-split',
 ])
 
-<section class="section-pad">
-    <div class="container">
-        <div class="row justify-content-center text-center mb-5" data-aos="fade-up">
-            <div class="col-lg-8">
-                <span class="nx-eyebrow mb-3">THE BIG PICTURE</span>
-                <h2 class="nx-section-title mb-3">Your Complete 9-Step Lead Generation Blueprint</h2>
-                <p class="nx-lead mb-0">
-                    Each step connects into the next so your outreach, social media, website, and sales conversations pull in the same direction.
-                </p>
+{{-- 4 Deterministic Stages Summary (HowItWorks.html Pattern) --}}
+<section class="border-b border-light-outline-variant bg-light-surface">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div class="max-w-2xl">
+                <span class="font-label text-label-md text-light-primary block mb-gutter-xs">FOUR DETERMINISTIC STAGES</span>
+                <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+                    From raw market data to booked discovery calls.
+                </h2>
             </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+                Every stage pairs an execution output with a concrete Human Gate before anything reaches a prospect.
+            </p>
         </div>
 
-        <div class="nx-diagram-frame mb-5" data-aos="fade-up" data-aos-delay="80">
-            <img src="{{ asset('assets/images/illustrations/how-it-works-system.svg') }}" alt="Full 9-step Nexteck workflow diagram">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+                <div class="flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                        <span class="font-label text-label-sm text-light-primary">STAGE 1 · SOURCE</span>
+                        <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">filter_alt</span>
+                    </div>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">Target &amp; Verify</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">
+                        Define your ideal UK/global sector and pull verified corporate contacts, filtering out personal emails.
+                    </p>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface border border-light-outline-variant">
+                    <span class="font-label text-label-sm text-light-secondary block">HUMAN GATE</span>
+                    <span class="font-body text-body-sm text-light-on-surface">Verify ICP fit &amp; data source compliance.</span>
+                </div>
+            </article>
+
+            <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+                <div class="flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                        <span class="font-label text-label-sm text-light-primary">STAGE 2 · PRODUCE</span>
+                        <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">edit_note</span>
+                    </div>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">Draft &amp; Score</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">
+                        Tier accounts, prepare 4-touch emails, turn audit findings into social posts, and structure AEO/GEO pages.
+                    </p>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface border border-light-outline-variant">
+                    <span class="font-label text-label-sm text-light-secondary block">HUMAN GATE</span>
+                    <span class="font-body text-body-sm text-light-on-surface">Fact-check claims; zero invented stats.</span>
+                </div>
+            </article>
+
+            <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+                <div class="flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                        <span class="font-label text-label-sm text-light-secondary">STAGE 3 · APPROVE</span>
+                        <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">verified_user</span>
+                    </div>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">Approve &amp; Cap</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">
+                        Nothing sends or spends automatically. You approve outbound batches, publish social posts, and cap boosts.
+                    </p>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface border border-light-outline-variant">
+                    <span class="font-label text-label-sm text-light-secondary block">HUMAN GATE</span>
+                    <span class="font-body text-body-sm text-light-on-surface">100% sign-off on tone, DMs &amp; ad spend.</span>
+                </div>
+            </article>
+
+            <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+                <div class="flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                        <span class="font-label text-label-sm text-light-primary">STAGE 4 · CONVERT</span>
+                        <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">autorenew</span>
+                    </div>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">Book &amp; Compound</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">
+                        Leads land on one audit page, get a 30-min review, and weekly numbers feed Nexteck&#39;s refinement loop.
+                    </p>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface border border-light-outline-variant">
+                    <span class="font-label text-label-sm text-light-secondary block">HUMAN GATE</span>
+                    <span class="font-body text-body-sm text-light-on-surface">Human leads discovery call &amp; closes.</span>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+{{-- Interactive Human Approval Queue Simulator --}}
+<section class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+                <span class="font-label text-label-md text-light-secondary">INTERACTIVE APPROVAL QUEUE</span>
+                <h2 class="font-headline text-headline-lg text-light-on-surface text-balance">
+                    Try the Human Gate yourself.
+                </h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                    Before any output goes live, it lands in a single review queue. Approve ready-to-ship drafts or hold items that need a tweak.
+                </p>
+
+                <div class="p-gutter-lg rounded bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                        <span class="font-label text-label-sm text-light-on-surface-variant">QUEUE STATUS</span>
+                        <span id="queue-progress" class="font-label text-label-md text-light-secondary tabular-nums">0 / 3 APPROVED</span>
+                    </div>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">
+                        Click &#34;Approve&#34; or &#34;Hold&#34; on each item to see how Nexteck enforces brand safety across all three channels.
+                    </p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                <div class="queue-item p-gutter-lg rounded bg-light-surface border border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                        <div class="flex flex-wrap items-center gap-gutter-sm">
+                            <span class="font-label text-label-sm text-light-primary">TRACK A · EMAIL SEQUENCE</span>
+                            <span class="queue-status inline-flex items-center px-2 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">PENDING</span>
+                        </div>
+                        <h3 class="font-headline text-headline-sm text-light-on-surface">UK Logistics Directors (4-touch audit invite)</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant">Warmed-up domain · Opt-out verified · Est. bounce &lt; 2.1%</p>
+                    </div>
+                    <div class="flex items-center gap-gutter-sm shrink-0">
+                        <button type="button" data-action="edit" class="queue-btn flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-outline font-body text-label-lg">Hold</button>
+                        <button type="button" data-action="approve" class="queue-btn flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-secondary text-light-on-secondary border border-light-secondary hover:bg-light-tertiary font-body text-label-lg">Approve</button>
+                    </div>
+                </div>
+
+                <div class="queue-item p-gutter-lg rounded bg-light-surface border border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                        <div class="flex flex-wrap items-center gap-gutter-sm">
+                            <span class="font-label text-label-sm text-light-primary">TRACK B · PROVEN POST BOOST</span>
+                            <span class="queue-status inline-flex items-center px-2 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">PENDING</span>
+                        </div>
+                        <h3 class="font-headline text-headline-sm text-light-on-surface">LinkedIn Carousel: &#34;3 Audit Bottlenecks&#34;</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant">48h organic winner · Cap: £25/day for 5 days</p>
+                    </div>
+                    <div class="flex items-center gap-gutter-sm shrink-0">
+                        <button type="button" data-action="edit" class="queue-btn flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-outline font-body text-label-lg">Hold</button>
+                        <button type="button" data-action="approve" class="queue-btn flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-secondary text-light-on-secondary border border-light-secondary hover:bg-light-tertiary font-body text-label-lg">Approve</button>
+                    </div>
+                </div>
+
+                <div class="queue-item p-gutter-lg rounded bg-light-surface border border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                        <div class="flex flex-wrap items-center gap-gutter-sm">
+                            <span class="font-label text-label-sm text-light-primary">TRACK C · DAILY AEO/GEO GUIDE</span>
+                            <span class="queue-status inline-flex items-center px-2 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">PENDING</span>
+                        </div>
+                        <h3 class="font-headline text-headline-sm text-light-on-surface">&#34;How UK SMEs automate quoting without losing margin&#34;</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant">620 words · Answer-first schema · Zero unverified stats</p>
+                    </div>
+                    <div class="flex items-center gap-gutter-sm shrink-0">
+                        <button type="button" data-action="edit" class="queue-btn flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-outline font-body text-label-lg">Hold</button>
+                        <button type="button" data-action="approve" class="queue-btn flex-1 sm:flex-none px-gutter-md py-2 rounded bg-light-secondary text-light-on-secondary border border-light-secondary hover:bg-light-tertiary font-body text-label-lg">Approve</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{-- Complete 9-Step Blueprint --}}
+<section class="border-b border-light-outline-variant bg-light-surface">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div class="max-w-2xl">
+                <span class="font-label text-label-md text-light-primary block mb-gutter-xs">THE BIG PICTURE</span>
+                <h2 class="font-headline text-headline-lg text-light-on-surface">Your Complete 9-Step Lead Generation Blueprint</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+                Each step connects into the next so outreach, social media, website pages, and sales calls pull in the same direction.
+            </p>
         </div>
 
         @php
@@ -136,34 +293,32 @@
             ];
         @endphp
 
-        <div class="row g-4">
+        <div class="flex flex-col gap-gutter-md">
             @foreach ($steps as $step)
-                <div class="col-12" data-aos="fade-up">
-                    <div class="nx-card">
-                        <div class="d-flex flex-wrap align-items-center gap-3 mb-4 pb-3 border-bottom">
-                            <span class="nx-step-badge">{{ $step['num'] }}</span>
-                            <h3 class="nx-card-title mb-0">{{ $step['title'] }}</h3>
+                <article class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg">
+                    <div class="flex items-center gap-gutter-sm pb-gutter-md mb-gutter-md border-b border-light-outline-variant">
+                        <span class="px-2.5 py-1 rounded bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">{{ $step['num'] }}</span>
+                        <h3 class="font-headline text-headline-sm text-light-on-surface">{{ $step['title'] }}</h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+                        <div>
+                            <div class="font-label text-label-sm text-light-primary mb-gutter-xs">WHAT HAPPENS?</div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant">{{ $step['what'] }}</p>
                         </div>
-                        <div class="row g-4">
-                            <div class="col-md-6 col-lg-3">
-                                <div class="small fw-bold text-primary text-uppercase mb-1">What happens?</div>
-                                <p class="small text-secondary mb-0">{{ $step['what'] }}</p>
-                            </div>
-                            <div class="col-md-6 col-lg-3">
-                                <div class="small fw-bold text-primary text-uppercase mb-1">Why does it matter?</div>
-                                <p class="small text-secondary mb-0">{{ $step['why'] }}</p>
-                            </div>
-                            <div class="col-md-6 col-lg-3">
-                                <div class="small fw-bold text-primary text-uppercase mb-1">What do you provide?</div>
-                                <p class="small text-secondary mb-0">{{ $step['provide'] }}</p>
-                            </div>
-                            <div class="col-md-6 col-lg-3">
-                                <div class="small fw-bold text-primary text-uppercase mb-1">What happens next?</div>
-                                <p class="small text-secondary mb-0">{{ $step['next'] }}</p>
-                            </div>
+                        <div>
+                            <div class="font-label text-label-sm text-light-primary mb-gutter-xs">WHY DOES IT MATTER?</div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant">{{ $step['why'] }}</p>
+                        </div>
+                        <div>
+                            <div class="font-label text-label-sm text-light-secondary mb-gutter-xs">WHAT DO YOU PROVIDE?</div>
+                            <p class="font-body text-body-sm text-light-on-surface">{{ $step['provide'] }}</p>
+                        </div>
+                        <div>
+                            <div class="font-label text-label-sm text-light-secondary mb-gutter-xs">WHAT HAPPENS NEXT?</div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant">{{ $step['next'] }}</p>
                         </div>
                     </div>
-                </div>
+                </article>
             @endforeach
         </div>
     </div>
@@ -174,3 +329,39 @@
     'text' => 'Request a Free Technology Audit and we will walk through your website, visibility, and lead capture step by step.',
 ])
 @endsection
+
+@push('scripts')
+<script>
+(function () {
+    var items = document.querySelectorAll('.queue-item');
+    var progress = document.getElementById('queue-progress');
+
+    function updateProgress() {
+        var approved = 0;
+        items.forEach(function (item) {
+            if (item.getAttribute('data-state') === 'approved') approved += 1;
+        });
+        if (progress) progress.textContent = approved + ' / ' + items.length + ' APPROVED';
+    }
+
+    items.forEach(function (item) {
+        var badge = item.querySelector('.queue-status');
+        item.querySelectorAll('.queue-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var action = btn.getAttribute('data-action');
+                if (action === 'approve') {
+                    item.setAttribute('data-state', 'approved');
+                    badge.textContent = 'APPROVED';
+                    badge.className = 'queue-status inline-flex items-center px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm';
+                } else {
+                    item.setAttribute('data-state', 'held');
+                    badge.textContent = 'HELD FOR EDIT';
+                    badge.className = 'queue-status inline-flex items-center px-2 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm';
+                }
+                updateProgress();
+            });
+        });
+    });
+})();
+</script>
+@endpush
