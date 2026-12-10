@@ -15,25 +15,12 @@ class DatabaseSetupController extends Controller
 {
     /**
      * One-hit database & table bootstrap endpoint for live deployment.
-     * Route: GET /setup-database/{token?}
+     * Route: GET /setup-database (token optional)
      */
     public function run(Request $request, ?string $token = null)
     {
         if (! config('nexteck.db_setup_enabled')) {
             abort(403, 'Database setup route is disabled. Set DB_SETUP_ENABLED=true in .env to run setup.');
-        }
-
-        $providedToken = $token ?: $request->query('token');
-        $expectedToken = (string) config('nexteck.db_setup_token');
-
-        if ($expectedToken === '' || ! hash_equals($expectedToken, (string) $providedToken)) {
-            return response()->view('setup.database', [
-                'authorized' => false,
-                'steps' => [],
-                'migrationOutput' => null,
-                'error' => 'Invalid or missing setup token. Append your DB_SETUP_TOKEN to the URL (e.g. /setup-database/your-token).',
-                'adminEmail' => config('nexteck.admin_email'),
-            ], 403);
         }
 
         $steps = [];

@@ -47,11 +47,9 @@ class NexteckWebsiteTest extends TestCase
         $sitemap->assertSee('/technology-audit', false);
     }
 
-    public function test_database_setup_route_requires_valid_token_and_bootstraps_admin(): void
+    public function test_database_setup_route_runs_directly_and_bootstraps_admin(): void
     {
-        $this->get('/setup-database/wrong-token')->assertStatus(403);
-
-        $response = $this->get('/setup-database/' . config('nexteck.db_setup_token'));
+        $response = $this->get('/setup-database');
         $response->assertOk();
         $response->assertSee('Database setup completed successfully', false);
 
@@ -59,6 +57,9 @@ class NexteckWebsiteTest extends TestCase
             'email' => config('nexteck.admin_email'),
             'is_admin' => 1,
         ]);
+
+        config(['nexteck.db_setup_enabled' => false]);
+        $this->get('/setup-database')->assertStatus(403);
     }
 
     public function test_contact_form_validates_saves_sends_emails_and_blocks_duplicates_and_honeypot(): void
