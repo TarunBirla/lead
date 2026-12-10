@@ -10,9 +10,33 @@
     "@context": "https://schema.org",
     "@type": "Service",
     "name": "Free Business Technology & Lead Generation Audit",
-    "provider": { "@type": "Organization", "name": "{{ config('nexteck.legal_name') }}" },
+    "provider": { "@id": "{{ url('/') }}#organization" },
     "description": "Complimentary evaluation covering website performance, digital presence, lead generation, marketing opportunities, business processes, and automation opportunities.",
-    "areaServed": "United Kingdom"
+    "areaServed": ["United Kingdom", "United States", "United Arab Emirates"]
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Is the Nexteck Technology Audit genuinely free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The initial website, search visibility, and lead-capture audit and 30-minute walkthrough call are complimentary with zero obligation."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What do I receive after submitting the Technology Audit form?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You receive plain-English observations across website speed, search and AI readability, lead capture gaps, and automation opportunities, followed by a 30-minute walkthrough."
+            }
+        }
+    ]
 }
 </script>
 @endpush

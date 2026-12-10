@@ -1,5 +1,5 @@
 @php
-    $isServiceActive = request()->routeIs('outbound', 'inbound', 'seo-ai', 'lead-conversion');
+    $isServiceActive = request()->routeIs('outbound', 'inbound', 'seo-ai', 'seo-geo-aeo-aio-sxo', 'lead-conversion');
 @endphp
 
 <header class="sticky-top">
@@ -55,6 +55,15 @@
                                 </a>
                             </li>
                             <li>
+                                <a class="dropdown-item nx-dropdown-item {{ request()->routeIs('seo-geo-aeo-aio-sxo') ? 'active' : '' }}" href="{{ route('seo-geo-aeo-aio-sxo') }}">
+                                    <span class="nx-dropdown-icon"><i class="bi bi-stars"></i></span>
+                                    <span>
+                                        <strong class="d-block small">SEO, GEO, AEO, AIO &amp; SXO</strong>
+                                        <span class="text-secondary" style="font-size:0.78rem;">Complete search &amp; AI growth strategy</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
                                 <a class="dropdown-item nx-dropdown-item {{ request()->routeIs('lead-conversion') ? 'active' : '' }}" href="{{ route('lead-conversion') }}">
                                     <span class="nx-dropdown-icon"><i class="bi bi-funnel"></i></span>
                                     <span>
@@ -102,6 +111,7 @@
                 <li class="nav-item"><a class="nav-link nx-nav-link {{ request()->routeIs('outbound') ? 'active' : '' }}" href="{{ route('outbound') }}"><i class="bi bi-send-check me-2 text-primary"></i>Outbound Lead Generation</a></li>
                 <li class="nav-item"><a class="nav-link nx-nav-link {{ request()->routeIs('inbound') ? 'active' : '' }}" href="{{ route('inbound') }}"><i class="bi bi-megaphone me-2 text-primary"></i>Inbound Marketing</a></li>
                 <li class="nav-item"><a class="nav-link nx-nav-link {{ request()->routeIs('seo-ai') ? 'active' : '' }}" href="{{ route('seo-ai') }}"><i class="bi bi-search me-2 text-primary"></i>SEO &amp; AI Visibility</a></li>
+                <li class="nav-item"><a class="nav-link nx-nav-link {{ request()->routeIs('seo-geo-aeo-aio-sxo') ? 'active' : '' }}" href="{{ route('seo-geo-aeo-aio-sxo') }}"><i class="bi bi-stars me-2 text-primary"></i>SEO, GEO, AEO, AIO &amp; SXO</a></li>
                 <li class="nav-item"><a class="nav-link nx-nav-link {{ request()->routeIs('lead-conversion') ? 'active' : '' }}" href="{{ route('lead-conversion') }}"><i class="bi bi-funnel me-2 text-primary"></i>Lead Conversion</a></li>
                 <li class="nav-item mt-2"><a class="nav-link nx-nav-link {{ request()->routeIs('technology-audit') ? 'active' : '' }}" href="{{ route('technology-audit') }}">Technology Audit</a></li>
                 <li class="nav-item"><a class="nav-link nx-nav-link {{ request()->routeIs('about') ? 'active' : '' }}" href="{{ route('about') }}">About</a></li>

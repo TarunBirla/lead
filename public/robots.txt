@@ -3,13 +3,29 @@ Allow: /
 Disallow: /admin
 Disallow: /setup-database
 
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+Disallow: /setup-database
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+Disallow: /setup-database
+
 User-agent: GPTBot
 Allow: /
+Disallow: /admin
+Disallow: /setup-database
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /admin
+Disallow: /setup-database
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /admin
+Disallow: /setup-database
 
 Sitemap: https://leadstrategy.nexteck.uk/sitemap.xml

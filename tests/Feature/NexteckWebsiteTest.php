@@ -26,6 +26,7 @@ class NexteckWebsiteTest extends TestCase
             '/outbound-lead-generation' => 'What Is Outbound Lead Generation?',
             '/inbound-marketing' => 'Earn Attention by Being Genuinely Useful',
             '/seo-ai-visibility' => 'SEO, AEO and GEO Explained Without Jargon',
+            '/seo-geo-aeo-aio-sxo' => 'SEO, GEO, AEO, AIO & SXO Services',
             '/lead-conversion' => 'Turn Website Interest Into Meaningful Sales Conversations',
             '/technology-audit' => "Discover What's Holding Your Business Back.",
             '/about' => 'Nexteck Consulting Ltd',
@@ -45,6 +46,10 @@ class NexteckWebsiteTest extends TestCase
         $sitemap->assertHeader('Content-Type', 'application/xml; charset=utf-8');
         $sitemap->assertSee('<urlset', false);
         $sitemap->assertSee('/technology-audit', false);
+        $sitemap->assertSee('/seo-geo-aeo-aio-sxo', false);
+
+        $this->assertFileExists(public_path('robots.txt'));
+        $this->assertFileExists(public_path('llms.txt'));
     }
 
     public function test_database_setup_route_runs_directly_and_bootstraps_admin(): void

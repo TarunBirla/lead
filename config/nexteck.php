@@ -36,10 +36,19 @@ return [
         'Outbound Lead Generation',
         'Inbound Marketing',
         'SEO, AEO & GEO Visibility',
+        'SEO, GEO, AEO, AIO & SXO Services',
         'Lead Conversion Optimisation',
         'Free Technology Audit',
         'Complete Business Growth System',
         'Custom Software & Automation',
+    ],
+
+    // Analytics, Tag Manager & Webmaster Verification (configured via .env)
+    'analytics' => [
+        'ga4_id' => env('GA4_MEASUREMENT_ID'),
+        'gtm_id' => env('GTM_CONTAINER_ID'),
+        'gsc_verification' => env('GSC_SITE_VERIFICATION'),
+        'bing_verification' => env('BING_SITE_VERIFICATION'),
     ],
 
     // Industry options for technology audit form

@@ -26,10 +26,10 @@
     'eyebrow' => 'SEO, AEO & GEO',
     'title' => 'Make Your Business Easy to Understand on Google and AI Search',
     'description' => 'Customers do not just scroll search results anymore — they read direct answer boxes and ask AI assistants for recommendations. We build the clarity both look for.',
-    'primaryText' => 'Book Free Technology Audit',
-    'primaryUrl' => route('technology-audit'),
-    'secondaryText' => 'See Lead Conversion',
-    'secondaryUrl' => route('lead-conversion'),
+    'primaryText' => 'Explore Full SEO, GEO, AEO, AIO & SXO Services',
+    'primaryUrl' => route('seo-geo-aeo-aio-sxo'),
+    'secondaryText' => 'Book Free Technology Audit',
+    'secondaryUrl' => route('technology-audit'),
     'image' => 'assets/images/services/seo-ai-visibility.webp',
     'imageAlt' => 'Digital strategy advisor and business owner reviewing search and AI visibility metrics',
     'badgeTitle' => 'Honest Foundations',
@@ -138,14 +138,19 @@
         </div>
 
         <div class="alert bg-white border border-primary-subtle rounded-4 p-4 mt-5 shadow-sm" data-aos="fade-up">
-            <div class="d-flex align-items-start gap-3">
-                <span class="nx-dropdown-icon"><i class="bi bi-shield-check"></i></span>
-                <div>
-                    <h3 class="h6 fw-bold mb-1">Our Honest Commitment on Search &amp; AI Visibility</h3>
-                    <p class="small text-secondary mb-0">
-                        Nexteck never guarantees specific Google search positions or guaranteed AI assistant mentions, because search algorithms and AI models are controlled independently by third parties. What we guarantee is clean technical foundations, transparent reporting, and high-clarity content built for real buyers.
-                    </p>
+            <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+                <div class="d-flex align-items-start gap-3">
+                    <span class="nx-dropdown-icon"><i class="bi bi-shield-check"></i></span>
+                    <div>
+                        <h3 class="h6 fw-bold mb-1">Our Honest Commitment on Search &amp; AI Visibility</h3>
+                        <p class="small text-secondary mb-0">
+                            Nexteck never guarantees specific Google search positions or guaranteed AI assistant mentions, because search algorithms and AI models are controlled independently by third parties. What we guarantee is clean technical foundations, transparent reporting, and high-clarity content built for real buyers.
+                        </p>
+                    </div>
                 </div>
+                <a href="{{ route('seo-geo-aeo-aio-sxo') }}" class="btn-nx-primary flex-shrink-0">
+                    Full 5-Pillar Service <i class="bi bi-arrow-right"></i>
+                </a>
             </div>
         </div>
     </div>

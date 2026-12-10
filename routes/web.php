@@ -20,6 +20,7 @@ Route::get('/how-it-works', [PageController::class, 'howItWorks'])->name('how-it
 Route::get('/outbound-lead-generation', [PageController::class, 'outbound'])->name('outbound');
 Route::get('/inbound-marketing', [PageController::class, 'inbound'])->name('inbound');
 Route::get('/seo-ai-visibility', [PageController::class, 'seoAiVisibility'])->name('seo-ai');
+Route::get('/seo-geo-aeo-aio-sxo', [PageController::class, 'seoGeoAeoAioSxo'])->name('seo-geo-aeo-aio-sxo');
 Route::get('/lead-conversion', [PageController::class, 'leadConversion'])->name('lead-conversion');
 Route::get('/technology-audit', [PageController::class, 'technologyAudit'])->name('technology-audit');
 Route::get('/about', [PageController::class, 'about'])->name('about');

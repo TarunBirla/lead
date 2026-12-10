@@ -321,8 +321,8 @@
                 <p class="text-secondary mb-4">
                     We organise your website with clean structure, plain-English buyer answers, and technical schema so both search engines and AI systems understand your services accurately. While no honest company can guarantee rankings or AI citations, strong foundations compound month after month.
                 </p>
-                <a href="{{ route('seo-ai') }}" class="btn-nx-secondary">
-                    Understand SEO, AEO &amp; GEO <i class="bi bi-arrow-right"></i>
+                <a href="{{ route('seo-geo-aeo-aio-sxo') }}" class="btn-nx-secondary">
+                    Explore SEO, GEO, AEO, AIO &amp; SXO <i class="bi bi-arrow-right"></i>
                 </a>
             </div>
         </div>

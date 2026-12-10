@@ -14,6 +14,7 @@ class SitemapController extends Controller
             ['route' => 'outbound', 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['route' => 'inbound', 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['route' => 'seo-ai', 'priority' => '0.9', 'changefreq' => 'monthly'],
+            ['route' => 'seo-geo-aeo-aio-sxo', 'priority' => '0.95', 'changefreq' => 'weekly'],
             ['route' => 'lead-conversion', 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['route' => 'technology-audit', 'priority' => '0.95', 'changefreq' => 'weekly'],
             ['route' => 'about', 'priority' => '0.7', 'changefreq' => 'monthly'],

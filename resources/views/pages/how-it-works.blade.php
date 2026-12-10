@@ -1,8 +1,30 @@
 @extends('layouts.app')
 
-@section('title', 'How It Works | Nexteck 9-Step Business Growth System')
-@section('meta_description', 'See how Nexteck builds a predictable lead generation system in 9 clear steps — from defining your ideal audience to converting visitors into booked calls.')
+@section('title', 'How It Works | Nexteck 9-Step B2B Lead Generation & Growth Strategy')
+@section('meta_description', 'See how Nexteck builds a predictable B2B lead generation system in 9 clear steps — from defining your ideal audience to converting visitors into booked calls.')
 @section('canonical', route('how-it-works'))
+
+@push('schema')
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How the Nexteck B2B Lead Generation System Works",
+    "description": "Nine practical steps connecting ideal customer profiling, outbound outreach, inbound content, search visibility, and website conversion.",
+    "step": [
+        {"@type": "HowToStep", "position": 1, "name": "Understanding the Business", "text": "Review your services, margins, sales cycle, and current bottlenecks."},
+        {"@type": "HowToStep", "position": 2, "name": "Defining the Target Audience", "text": "Pinpoint ideal industries, company sizes, and corporate decision-makers."},
+        {"@type": "HowToStep", "position": 3, "name": "Building the Growth Strategy", "text": "Align outbound outreach, inbound content, search pages, and the free technology audit offer."},
+        {"@type": "HowToStep", "position": 4, "name": "Generating Potential Leads", "text": "Build verified corporate lists and run polite personalised outreach sequences."},
+        {"@type": "HowToStep", "position": 5, "name": "Publishing Helpful Content", "text": "Share practical LinkedIn and Instagram posts answering real buyer questions."},
+        {"@type": "HowToStep", "position": 6, "name": "Improving Search & AI Visibility", "text": "Apply SEO, GEO, AEO, AIO and SXO foundations across website pages."},
+        {"@type": "HowToStep", "position": 7, "name": "Converting Visitors Into Enquiries", "text": "Guide prospects to a focused audit or contact form with prompt confirmation."},
+        {"@type": "HowToStep", "position": 8, "name": "Measuring Performance", "text": "Track replies, engagement, search clicks, form submissions, and discovery calls."},
+        {"@type": "HowToStep", "position": 9, "name": "Improving the Strategy Weekly", "text": "Refine messaging and focus resources on proven channels every week."}
+    ]
+}
+</script>
+@endpush
 
 @section('content')
 @include('partials.hero', [

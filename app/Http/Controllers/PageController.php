@@ -31,6 +31,11 @@ class PageController extends Controller
         return view('pages.seo-ai-visibility');
     }
 
+    public function seoGeoAeoAioSxo(): View
+    {
+        return view('pages.seo-geo-aeo-aio-sxo');
+    }
+
     public function leadConversion(): View
     {
         return view('pages.lead-conversion');

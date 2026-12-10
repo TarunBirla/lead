@@ -31,6 +31,7 @@
                     <li><a href="{{ route('outbound') }}">Outbound Lead Generation</a></li>
                     <li><a href="{{ route('inbound') }}">Inbound Marketing</a></li>
                     <li><a href="{{ route('seo-ai') }}">SEO &amp; AI Visibility</a></li>
+                    <li><a href="{{ route('seo-geo-aeo-aio-sxo') }}">SEO, GEO, AEO, AIO &amp; SXO</a></li>
                     <li><a href="{{ route('lead-conversion') }}">Lead Conversion</a></li>
                     <li><a href="{{ route('technology-audit') }}">Free Technology Audit</a></li>
                 </ul>
