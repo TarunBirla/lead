@@ -69,6 +69,7 @@ class NexteckWebsiteTest extends TestCase
 
     public function test_contact_form_validates_saves_sends_emails_and_blocks_duplicates_and_honeypot(): void
     {
+        config(['nexteck.notification_email' => 'info@nexteck.co.uk,phil.andreson@nexteck.uk']);
         Mail::fake();
 
         $payload = [
@@ -93,8 +94,9 @@ class NexteckWebsiteTest extends TestCase
             'status' => 'New',
         ]);
 
-        Mail::assertSent(ContactEnquiryNotification::class);
-        Mail::assertSent(ContactEnquiryAcknowledgement::class);
+        Mail::assertSent(ContactEnquiryNotification::class, fn ($mail) => $mail->hasTo('info@nexteck.co.uk'));
+        Mail::assertSent(ContactEnquiryNotification::class, fn ($mail) => $mail->hasTo('phil.andreson@nexteck.uk'));
+        Mail::assertSent(ContactEnquiryAcknowledgement::class, fn ($mail) => $mail->hasTo('alice@example.co.uk'));
 
         // Duplicate submission within 10 minutes is blocked gracefully
         $dup = $this->post('/contact', $payload);
@@ -129,6 +131,7 @@ class NexteckWebsiteTest extends TestCase
 
     public function test_technology_audit_form_validates_and_stores_submission(): void
     {
+        config(['nexteck.notification_email' => 'info@nexteck.co.uk,phil.andreson@nexteck.uk']);
         Mail::fake();
 
         $payload = [
@@ -153,8 +156,9 @@ class NexteckWebsiteTest extends TestCase
             'status' => 'New',
         ]);
 
-        Mail::assertSent(AuditRequestNotification::class);
-        Mail::assertSent(AuditRequestAcknowledgement::class);
+        Mail::assertSent(AuditRequestNotification::class, fn ($mail) => $mail->hasTo('info@nexteck.co.uk'));
+        Mail::assertSent(AuditRequestNotification::class, fn ($mail) => $mail->hasTo('phil.andreson@nexteck.uk'));
+        Mail::assertSent(AuditRequestAcknowledgement::class, fn ($mail) => $mail->hasTo('david@patelmanufacturing.co.uk'));
     }
 
     public function test_admin_routes_are_protected_and_support_management_and_csv_export(): void

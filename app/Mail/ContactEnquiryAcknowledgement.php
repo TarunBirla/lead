@@ -20,6 +20,7 @@ class ContactEnquiryAcknowledgement extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
+            replyTo: [config('nexteck.contact_email')],
             subject: 'We received your enquiry — Nexteck Consulting',
         );
     }

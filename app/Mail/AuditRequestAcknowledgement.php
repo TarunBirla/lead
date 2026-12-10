@@ -20,6 +20,7 @@ class AuditRequestAcknowledgement extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
+            replyTo: [config('nexteck.contact_email')],
             subject: 'Your Free Technology Audit Request — Nexteck Consulting',
         );
     }

@@ -60,11 +60,13 @@ class EnquiryController extends Controller
         }
 
         // Database record is saved; send notifications without blocking success if mail fails
-        $this->sendMailSafely(
-            config('nexteck.notification_email'),
-            new ContactEnquiryNotification($contact),
-            'Contact notification email failed'
-        );
+        foreach ($this->adminRecipients() as $adminEmail) {
+            $this->sendMailSafely(
+                $adminEmail,
+                new ContactEnquiryNotification($contact),
+                'Contact notification email failed for ' . $adminEmail
+            );
+        }
         $this->sendMailSafely(
             $contact->email,
             new ContactEnquiryAcknowledgement($contact),
@@ -119,11 +121,13 @@ class EnquiryController extends Controller
                 ->with('audit_error', 'We could not save your audit request right now due to a system issue. Please try again or email ' . config('nexteck.contact_email') . '.');
         }
 
-        $this->sendMailSafely(
-            config('nexteck.notification_email'),
-            new AuditRequestNotification($audit),
-            'Audit notification email failed'
-        );
+        foreach ($this->adminRecipients() as $adminEmail) {
+            $this->sendMailSafely(
+                $adminEmail,
+                new AuditRequestNotification($audit),
+                'Audit notification email failed for ' . $adminEmail
+            );
+        }
         $this->sendMailSafely(
             $audit->email,
             new AuditRequestAcknowledgement($audit),
@@ -133,6 +137,22 @@ class EnquiryController extends Controller
         return redirect()
             ->to(route('technology-audit') . '#audit-form-section')
             ->with('audit_success', 'Thank you, ' . $audit->name . '. Your Free Technology Audit request for ' . $audit->company_name . ' has been received. We will review your website and follow up within one business day.');
+    }
+
+    /**
+     * Parse one or more comma-separated admin notification addresses.
+     *
+     * @return array<int, string>
+     */
+    private function adminRecipients(): array
+    {
+        $raw = (string) config('nexteck.notification_email', '');
+        $parts = array_map('trim', explode(',', $raw));
+
+        return array_values(array_unique(array_filter(
+            $parts,
+            fn (string $email) => filter_var($email, FILTER_VALIDATE_EMAIL) !== false
+        )));
     }
 
     private function sendMailSafely(string $recipient, object $mailable, string $logLabel): void
