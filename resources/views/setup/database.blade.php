@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
     <title>Database Setup — Nexteck Lead Strategy</title>
+    <link rel="icon" type="image/svg+xml" href="{{ asset('assets/images/icons/nexteck-mark.svg') }}">
+    <link rel="alternate icon" href="{{ asset('favicon.ico') }}">
+    <meta name="theme-color" content="#780026">
     @include('partials.tailwind-config')
     <link href="{{ asset('assets/css/nexteck.css') }}" rel="stylesheet">
 </head>

@@ -36,8 +36,11 @@
     <meta name="twitter:description" content="@yield('meta_description', 'Discover a smarter way to attract potential customers, improve your online visibility, and turn business opportunities into meaningful conversations.')">
     <meta name="twitter:image" content="@yield('og_image', asset('assets/images/banners/hero-growth.webp'))">
 
-    <!-- Favicon -->
+    <!-- Favicon & Theme Color -->
     <link rel="icon" type="image/svg+xml" href="{{ asset('assets/images/icons/nexteck-mark.svg') }}">
+    <link rel="alternate icon" href="{{ asset('favicon.ico') }}">
+    <link rel="apple-touch-icon" href="{{ asset('assets/images/icons/nexteck-mark.svg') }}">
+    <meta name="theme-color" content="#780026">
 
     <!-- Rova Architectural Design System (Tailwind + Bricolage Grotesque, Commissioner, Fragment Mono) -->
     @include('partials.tailwind-config')

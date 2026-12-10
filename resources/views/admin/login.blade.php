@@ -6,6 +6,9 @@
     <meta name="robots" content="noindex, nofollow">
     <title>Admin Sign In — Nexteck</title>
     <link rel="icon" type="image/svg+xml" href="{{ asset('assets/images/icons/nexteck-mark.svg') }}">
+    <link rel="alternate icon" href="{{ asset('favicon.ico') }}">
+    <link rel="apple-touch-icon" href="{{ asset('assets/images/icons/nexteck-mark.svg') }}">
+    <meta name="theme-color" content="#780026">
     @include('partials.tailwind-config')
     <link href="{{ asset('assets/css/nexteck.css') }}" rel="stylesheet">
 </head>
