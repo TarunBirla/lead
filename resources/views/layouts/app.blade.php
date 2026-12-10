@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>@yield('title', 'Nexteck Business Growth System | B2B Lead Generation & Digital Growth Strategy')</title>
-    <meta name="description" content="@yield('meta_description', 'Nexteck helps business owners generate steady, qualified leads through outbound outreach, inbound marketing, SEO, GEO, AEO, AIO, SXO, and free technology audits.')">
+    <title>@yield('title', 'Rova — Human + AI Lead Generation Engine')</title>
+    <meta name="description" content="@yield('meta_description', 'Generic AI tools flood inboxes with off-brand noise. Rova pairs result-oriented AI execution with mandatory Human Approval Gates—so every email, social post, and pound spent drives booked calls without ever spoiling your brand.')">
     <meta name="robots" content="@yield('meta_robots', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1')">
     <meta name="author" content="{{ config('nexteck.legal_name') }}">
     <meta name="geo.region" content="GB-LND">

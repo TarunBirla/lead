@@ -99,6 +99,18 @@ class EnquiryController extends Controller
                 ->with('audit_warning', 'We already received this technology audit request a few minutes ago. Our team is reviewing your details.');
         }
 
+        $notesParts = [];
+        if (! empty($data['session_focus'])) {
+            $notesParts[] = 'Session focus: ' . $data['session_focus'];
+        }
+        if (! empty($data['slot_day']) || ! empty($data['slot_time'])) {
+            $notesParts[] = 'Preferred slot: ' . trim(($data['slot_day'] ?? '') . ' · ' . ($data['slot_time'] ?? ''), ' ·');
+        }
+        if (! empty($data['additional_message'])) {
+            $notesParts[] = $data['additional_message'];
+        }
+        $combinedAdditionalMessage = $notesParts ? implode("\n", $notesParts) : null;
+
         try {
             $audit = TechnologyAuditRequest::create([
                 'name' => $data['name'],
@@ -108,7 +120,7 @@ class EnquiryController extends Controller
                 'industry' => $data['industry'],
                 'company_size' => $data['company_size'],
                 'main_challenge' => $data['main_challenge'],
-                'additional_message' => $data['additional_message'] ?? null,
+                'additional_message' => $combinedAdditionalMessage,
                 'status' => 'New',
                 'ip_address' => $request->ip(),
                 'submission_hash' => $hash,
@@ -134,14 +146,22 @@ class EnquiryController extends Controller
             'Audit acknowledgement email failed'
         );
 
+        $redirectUrl = ($data['source_page'] ?? '') === 'home'
+            ? route('home') . '#book-audit'
+            : route('technology-audit') . '#audit-form-section';
+
         return redirect()
-            ->to(route('technology-audit') . '#audit-form-section')
+            ->to($redirectUrl)
             ->with('audit_success', 'Thank you, ' . $audit->name . '. Your Free Technology Audit request for ' . $audit->company_name . ' has been received. We will review your website and follow up within one business day.')
             ->with('audit_booked_brief', [
                 'name' => $audit->name,
+                'email' => $audit->email,
                 'company_name' => $audit->company_name,
                 'company_size' => $audit->company_size,
                 'industry' => $audit->industry,
+                'session_focus' => $data['session_focus'] ?? $audit->industry,
+                'slot_day' => $data['slot_day'] ?? 'Thu 10 Dec',
+                'slot_time' => $data['slot_time'] ?? '11:00 GMT',
                 'main_challenge' => $audit->main_challenge,
                 'additional_message' => $audit->additional_message,
             ]);

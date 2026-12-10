@@ -11,6 +11,7 @@ class SitemapController extends Controller
         $routes = [
             ['route' => 'home', 'priority' => '1.0', 'changefreq' => 'weekly'],
             ['route' => 'how-it-works', 'priority' => '0.9', 'changefreq' => 'monthly'],
+            ['route' => 'capabilities', 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['route' => 'outbound', 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['route' => 'inbound', 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['route' => 'seo-ai', 'priority' => '0.9', 'changefreq' => 'monthly'],

@@ -17,6 +17,7 @@ use Illuminate\Support\Facades\Route;
 */
 Route::get('/', [PageController::class, 'home'])->name('home');
 Route::get('/how-it-works', [PageController::class, 'howItWorks'])->name('how-it-works');
+Route::get('/capabilities', [PageController::class, 'capabilities'])->name('capabilities');
 Route::get('/outbound-lead-generation', [PageController::class, 'outbound'])->name('outbound');
 Route::get('/inbound-marketing', [PageController::class, 'inbound'])->name('inbound');
 Route::get('/seo-ai-visibility', [PageController::class, 'seoAiVisibility'])->name('seo-ai');

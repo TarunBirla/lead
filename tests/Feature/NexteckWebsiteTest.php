@@ -21,14 +21,15 @@ class NexteckWebsiteTest extends TestCase
     public function test_all_public_pages_and_sitemap_load_successfully(): void
     {
         $urls = [
-            '/' => 'Consistent Lead Generation',
-            '/how-it-works' => 'How the Nexteck Growth System Works',
+            '/' => "AI that only speaks won't win your pipeline.",
+            '/how-it-works' => 'AI does the heavy lifting. Humans hold the steering wheel.',
+            '/capabilities' => 'Built for output. Guarded by human judgment.',
             '/outbound-lead-generation' => 'What Is Outbound Lead Generation?',
             '/inbound-marketing' => 'Earn Attention by Being Genuinely Useful',
             '/seo-ai-visibility' => 'SEO, AEO and GEO Explained Without Jargon',
             '/seo-geo-aeo-aio-sxo' => 'SEO, GEO, AEO, AIO & SXO Services',
             '/lead-conversion' => 'Turn Website Interest Into Meaningful Sales Conversations',
-            '/technology-audit' => "Discover What's Holding Your Business Back.",
+            '/technology-audit' => 'Book your 30-minute audit or Rova demo.',
             '/about' => 'Nexteck Consulting Ltd',
             '/contact' => 'Send a Business Enquiry',
             '/privacy-policy' => 'Privacy Policy & Data Security',
@@ -38,7 +39,7 @@ class NexteckWebsiteTest extends TestCase
         foreach ($urls as $url => $expectedText) {
             $response = $this->get($url);
             $response->assertOk();
-            $response->assertSee($expectedText);
+            $response->assertSee($expectedText, ! str_contains($expectedText, "'"));
         }
 
         $sitemap = $this->get('/sitemap.xml');
@@ -159,6 +160,55 @@ class NexteckWebsiteTest extends TestCase
         Mail::assertSent(AuditRequestNotification::class, fn ($mail) => $mail->hasTo('info@nexteck.co.uk'));
         Mail::assertSent(AuditRequestNotification::class, fn ($mail) => $mail->hasTo('phil.andreson@nexteck.uk'));
         Mail::assertSent(AuditRequestAcknowledgement::class, fn ($mail) => $mail->hasTo('david@patelmanufacturing.co.uk'));
+    }
+
+    public function test_rova_simplified_audit_booking_wizard_stores_slot_and_brief(): void
+    {
+        Mail::fake();
+
+        $wizardPayload = [
+            'name' => 'Alex Morgan',
+            'email' => 'alex@hartwell-logistics.co.uk',
+            'company_size' => '26–100 staff (UK SME)',
+            'session_focus' => 'Free 30-min technology audit',
+            'slot_day' => 'Fri 11 Dec',
+            'slot_time' => '14:30 GMT',
+            'main_challenge' => 'Outbound sequences feel generic and risk our brand tone.',
+            'company_fax_hp' => '',
+        ];
+
+        $response = $this->followingRedirects()->post('/technology-audit', $wizardPayload);
+        $response->assertOk();
+        $response->assertSee('BOOKING CONFIRMED');
+        $response->assertSee('Fri 11 Dec at 14:30 GMT');
+        $response->assertSee('ROVA AI PRE-CALL BRIEF');
+
+        $this->assertDatabaseHas('technology_audit_requests', [
+            'email' => 'alex@hartwell-logistics.co.uk',
+            'company_name' => 'Hartwell Logistics',
+            'website' => 'https://hartwell-logistics.co.uk',
+            'company_size' => '26–100 staff (UK SME)',
+            'status' => 'New',
+        ]);
+
+        $homePayload = [
+            'name' => 'Sarah Jones',
+            'email' => 'sarah@thamesprecision.co.uk',
+            'company_size' => '10–25 staff (UK SME)',
+            'session_focus' => 'Rova 3-track engine demo',
+            'source_page' => 'home',
+            'main_challenge' => '',
+            'company_fax_hp' => '',
+        ];
+
+        $homeResponse = $this->post('/technology-audit', $homePayload);
+        $homeResponse->assertRedirect(route('home') . '#book-audit');
+        $homeResponse->assertSessionHas('audit_success');
+        $this->assertDatabaseHas('technology_audit_requests', [
+            'email' => 'sarah@thamesprecision.co.uk',
+            'company_name' => 'Thamesprecision',
+            'status' => 'New',
+        ]);
     }
 
     public function test_admin_routes_are_protected_and_support_management_and_csv_export(): void

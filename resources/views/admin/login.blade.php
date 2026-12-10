@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Admin Sign In — Nexteck</title>
+    <title>Rova Workspace Sign In</title>
     <link rel="icon" type="image/svg+xml" href="{{ asset('assets/images/icons/nexteck-mark.svg') }}">
     <link rel="alternate icon" href="{{ asset('favicon.ico') }}">
     <link rel="apple-touch-icon" href="{{ asset('assets/images/icons/nexteck-mark.svg') }}">
@@ -15,9 +15,9 @@
 <body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex items-center justify-center p-gutter-md">
 <div class="w-full max-w-md rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
     <div class="flex flex-col items-center text-center gap-gutter-xs">
-        <span class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-headline-sm">N</span>
-        <span class="font-label text-label-sm text-light-secondary mt-1">WORKSPACE ACCESS</span>
-        <h1 class="font-headline text-headline-md text-light-on-surface">Nexteck Admin Panel</h1>
+        <span class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-headline-sm">R</span>
+        <span class="font-label text-label-sm text-light-secondary mt-1">ROVA WORKSPACE · HUMAN GATE</span>
+        <h1 class="font-headline text-headline-md text-light-on-surface">Rova Workspace Sign In</h1>
         <p class="font-body text-body-sm text-light-on-surface-variant">Sign in to manage contacts and technology audit requests.</p>
     </div>
 
@@ -53,7 +53,7 @@
     </form>
 
     <div class="pt-gutter-md border-t border-light-outline-variant text-center">
-        <a href="{{ route('home') }}" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">&larr; Return to public website</a>
+        <a href="{{ route('home') }}" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">&larr; Public landing page</a>
     </div>
 </div>
 </body>

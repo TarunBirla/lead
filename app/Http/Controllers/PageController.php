@@ -16,6 +16,11 @@ class PageController extends Controller
         return view('pages.how-it-works');
     }
 
+    public function capabilities(): View
+    {
+        return view('pages.capabilities');
+    }
+
     public function outbound(): View
     {
         return view('pages.outbound');

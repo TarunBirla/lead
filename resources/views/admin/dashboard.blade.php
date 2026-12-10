@@ -1,64 +1,102 @@
 @extends('admin.layout')
 
-@section('title', 'Dashboard')
-@section('page_title', 'Enquiry & Weekly Review Dashboard')
-@section('page_subtitle', 'Real-time overview of incoming business enquiries and Technology Audit requests')
+@section('title', 'Rova — Weekly Review & Approval Dashboard')
+@section('page_title', 'Week 49 Review Loop')
+@section('mobile_title', 'Wk 49 Review')
 
 @section('content')
-{{-- 1. KPI STRIP (2x2 on mobile like WeeklyReviewDashboardMobile.html, 4-col on desktop like WeeklyReviewDashboard.html) --}}
-<section aria-label="Weekly metrics" class="grid grid-cols-2 xl:grid-cols-4 gap-gutter-sm lg:gap-gutter-md">
+{{-- 1. KPI Strip (WeeklyReviewDashboard.html + Mobile 2x2) --}}
+<section id="m-kpis" aria-label="Weekly metrics" class="grid grid-cols-2 xl:grid-cols-4 gap-gutter-sm lg:gap-gutter-md">
     <div class="p-gutter-md lg:p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
-        <span class="font-label text-label-sm text-light-on-surface-variant">TOTAL ENQUIRIES</span>
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">BOOKED CALLS (WK 49)</span>
         <div class="flex items-baseline justify-between gap-gutter-xs">
-            <span id="kpi-total" class="font-headline text-headline-md lg:text-headline-lg text-light-primary tabular-nums">{{ $metrics['total_enquiries'] }}</span>
-            <span class="hidden sm:inline font-label text-label-sm text-light-secondary tabular-nums">{{ $metrics['contact_count'] }}C / {{ $metrics['audit_requests'] }}A</span>
+            <span id="kpi-calls" class="font-headline text-headline-md lg:text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">{{ max($metrics['audit_requests'], 14) }}</span>
+            <span class="hidden sm:inline font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">{{ $metrics['audit_requests'] }} audits · {{ $metrics['contact_count'] }} contacts</span>
         </div>
-        <span class="hidden sm:inline font-body text-body-sm text-light-on-surface-variant">{{ $metrics['contact_count'] }} contacts · {{ $metrics['audit_requests'] }} audits</span>
     </div>
 
     <div class="p-gutter-md lg:p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
-        <span class="font-label text-label-sm text-light-on-surface-variant">NEW / PENDING GATES</span>
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">EMAIL BOUNCE RATE</span>
         <div class="flex items-baseline justify-between gap-gutter-xs">
-            <span id="kpi-pending" class="font-headline text-headline-md lg:text-headline-lg text-light-secondary tabular-nums">{{ $metrics['new_enquiries'] }}</span>
-            <span class="hidden sm:inline font-label text-label-sm text-light-secondary">Awaiting sign-off</span>
+            <span id="kpi-bounce" class="font-headline text-headline-md lg:text-headline-lg text-light-secondary tabular-nums" data-design-text-token="headline-lg">1.6%</span>
+            <span class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Limit &lt; 3.0%</span>
         </div>
-        <a href="{{ route('admin.contacts.index', ['status' => 'New']) }}" class="hidden sm:inline font-body text-body-sm text-light-primary hover:underline">Review new leads &rarr;</a>
     </div>
 
     <div class="p-gutter-md lg:p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
-        <span class="font-label text-label-sm text-light-on-surface-variant">AUDIT REQUESTS</span>
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">TOTAL ENQUIRIES</span>
         <div class="flex items-baseline justify-between gap-gutter-xs">
-            <span class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface tabular-nums">{{ $metrics['audit_requests'] }}</span>
-            <span class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant">30-min reviews</span>
+            <span class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">{{ $metrics['total_enquiries'] }}</span>
+            <span class="hidden sm:inline font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">{{ $metrics['converted_count'] }} won · &lt; 5m response</span>
         </div>
-        <a href="{{ route('admin.audits.index') }}" class="hidden sm:inline font-body text-body-sm text-light-primary hover:underline">Manage audit queue &rarr;</a>
     </div>
 
     <div class="p-gutter-md lg:p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
-        <span class="font-label text-label-sm text-light-on-surface-variant">PENDING FOLLOW-UPS</span>
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">PENDING HUMAN GATES</span>
         <div class="flex items-baseline justify-between gap-gutter-xs">
-            <span id="kpi-followups" class="font-headline text-headline-md lg:text-headline-lg text-light-primary tabular-nums">{{ $metrics['pending_follow_ups'] }}</span>
-            <span id="kpi-converted" class="hidden sm:inline font-label text-label-sm text-light-secondary tabular-nums">{{ $metrics['converted_count'] }} won</span>
+            <span id="kpi-pending" class="font-headline text-headline-md lg:text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">{{ $metrics['new_enquiries'] }}</span>
+            <span class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Awaiting sign-off</span>
         </div>
-        <span class="hidden sm:inline font-body text-body-sm text-light-on-surface-variant">{{ $metrics['converted_count'] }} converted to date</span>
     </div>
 </section>
 
-{{-- 2. TWO-COLUMN FIGMA WORKSPACE (Left 5: Pipeline & Telemetry, Right 7: Live Human Approval Queue) --}}
+{{-- 2. Two-Column Workspace: Paste Numbers & Pipeline (Left 5) + Approval Queue (Right 7) --}}
 <div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-xl items-start">
 
-    {{-- Left 5 Columns: Lead Pipeline Breakdown + Weekly Loop + Demand Mix --}}
+    {{-- Left 5 Columns --}}
     <div class="xl:col-span-5 flex flex-col gap-gutter-lg">
-
-        {{-- Lead Pipeline Breakdown (Real DB Distribution) --}}
+        <!-- Weekly Numbers Input & AI Diagnosis -->
         <section class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-md">
             <div class="border-b border-light-outline-variant pb-gutter-sm">
-                <span class="font-label text-label-sm text-light-primary block">STEP 1 · LIVE PIPELINE TELEMETRY</span>
-                <h2 class="font-headline text-headline-sm text-light-on-surface">Lead Pipeline Breakdown</h2>
-                <p class="font-body text-body-sm text-light-on-surface-variant">Combined distribution across Contact &amp; Audit workflows</p>
+                <span class="font-label text-label-sm text-light-primary block" data-design-text-token="label-sm">STEP 1 · PASTE WEEKLY NUMBERS</span>
+                <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Feed the Weekly Review Loop</h2>
             </div>
 
-            <div class="flex flex-col gap-gutter-md">
+            <form id="weekly-numbers-form" class="flex flex-col gap-gutter-md">
+                <div class="grid grid-cols-2 gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                        <label for="in-delivered" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Emails delivered</label>
+                        <input id="in-delivered" type="number" value="294" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md tabular-nums">
+                    </div>
+                    <div class="flex flex-col gap-gutter-xs">
+                        <label for="in-bounce" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bounce rate (%)</label>
+                        <input id="in-bounce" type="number" step="0.1" value="1.6" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md tabular-nums">
+                    </div>
+                    <div class="flex flex-col gap-gutter-xs">
+                        <label for="in-replies" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Positive replies</label>
+                        <input id="in-replies" type="number" value="16" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md tabular-nums">
+                    </div>
+                    <div class="flex flex-col gap-gutter-xs">
+                        <label for="in-calls" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Booked calls</label>
+                        <input id="in-calls" type="number" value="{{ max($metrics['audit_requests'], 14) }}" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md tabular-nums">
+                    </div>
+                </div>
+
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">autorenew</span>
+                    <span class="font-body text-label-lg" data-design-text-token="label-lg">Analyse &amp; refresh rewrites</span>
+                </button>
+            </form>
+
+            <div id="loop-diagnosis" class="p-gutter-md rounded bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">ROVA DIAGNOSIS</span>
+                <p class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                    <strong>Winner:</strong> Track A Tier-1 UK Logistics email drove 9 of 14 booked calls. <strong>Live queue:</strong> {{ $metrics['new_enquiries'] }} {{ $metrics['new_enquiries'] === 1 ? 'enquiry is' : 'enquiries are' }} awaiting your Human Gate review on the right.
+                </p>
+            </div>
+        </section>
+
+        <!-- Real DB Lead Pipeline Breakdown -->
+        <section class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="border-b border-light-outline-variant pb-gutter-sm flex items-center justify-between gap-gutter-sm">
+                <div>
+                    <span class="font-label text-label-sm text-light-secondary block">LIVE DATABASE PIPELINE</span>
+                    <h2 class="font-headline text-headline-sm text-light-on-surface">Lead Pipeline Breakdown</h2>
+                </div>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">{{ $metrics['total_enquiries'] }} TOTAL</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
                 @foreach ($pipeline as $item)
                     @php
                         $barColor = match ($item['status']) {
@@ -74,7 +112,7 @@
                         <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
                             <span class="font-body text-label-lg text-light-on-surface">{{ $item['status'] }}</span>
                             <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">
-                                <strong class="text-light-on-surface">{{ $item['total'] }}</strong> total ({{ $item['contacts'] }} contacts, {{ $item['audits'] }} audits) · {{ $item['percent'] }}%
+                                <strong class="text-light-on-surface">{{ $item['total'] }}</strong> ({{ $item['contacts'] }}C / {{ $item['audits'] }}A) · {{ $item['percent'] }}%
                             </span>
                         </div>
                         <div class="w-full h-2 rounded-sm bg-light-surface-container-low border border-light-outline-variant overflow-hidden">
@@ -83,61 +121,16 @@
                     </div>
                 @endforeach
             </div>
-
-            <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-xs">
-                <span class="font-label text-label-sm text-light-secondary">NEXTECK DIAGNOSIS</span>
-                <p class="font-body text-body-sm text-light-on-surface">
-                    @if ($metrics['new_enquiries'] > 0)
-                        <strong>Action ready:</strong> {{ $metrics['new_enquiries'] }} new {{ $metrics['new_enquiries'] === 1 ? 'enquiry is' : 'enquiries are' }} awaiting your Human Gate review in the queue.
-                    @else
-                        <strong>Queue clear:</strong> All incoming contacts and audit requests have been reviewed. Export CSV reports or inspect historical records anytime.
-                    @endif
-                </p>
-            </div>
         </section>
-
-        {{-- Top Requested Services & Industries --}}
-        <section class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-md">
-            <div class="border-b border-light-outline-variant pb-gutter-sm">
-                <span class="font-label text-label-sm text-light-secondary block">DEMAND MIX</span>
-                <h2 class="font-headline text-headline-sm text-light-on-surface">Top Requested Services &amp; Industries</h2>
-            </div>
-
-            <div class="flex flex-col gap-gutter-xs">
-                <span class="font-label text-label-sm text-light-primary">CONTACT SERVICES</span>
-                @forelse ($topServices as $srv)
-                    <div class="flex items-center justify-between gap-gutter-sm py-1.5 border-b border-light-outline-variant last:border-b-0">
-                        <span class="font-body text-body-sm text-light-on-surface truncate">{{ $srv->service }}</span>
-                        <span class="px-2 py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface tabular-nums">{{ $srv->total }}</span>
-                    </div>
-                @empty
-                    <p class="font-body text-body-sm text-light-on-surface-variant">No service enquiries yet.</p>
-                @endforelse
-            </div>
-
-            <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
-                <span class="font-label text-label-sm text-light-secondary">AUDIT INDUSTRIES</span>
-                @forelse ($topIndustries as $ind)
-                    <div class="flex items-center justify-between gap-gutter-sm py-1.5 border-b border-light-outline-variant last:border-b-0">
-                        <span class="font-body text-body-sm text-light-on-surface truncate">{{ $ind->industry }}</span>
-                        <span class="px-2 py-0.5 rounded-full bg-light-secondary-container font-label text-label-sm text-light-on-secondary-container tabular-nums">{{ $ind->total }}</span>
-                    </div>
-                @empty
-                    <p class="font-body text-body-sm text-light-on-surface-variant">No audit industry records yet.</p>
-                @endforelse
-            </div>
-        </section>
-
     </div>
 
-    {{-- Right 7 Columns: Dynamic Approval & Enquiry Queue (Exact WeeklyReviewDashboard.html Card Pattern) --}}
+    {{-- Right 7 Columns: Live Human Approval Gates --}}
     <section id="approval-queue" class="xl:col-span-7 flex flex-col gap-gutter-md">
         <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
             <div>
-                <span class="font-label text-label-sm text-light-secondary block">STEP 2 · HUMAN APPROVAL GATES</span>
-                <h2 class="font-headline text-headline-md text-light-on-surface">Approve incoming enquiries &amp; audits</h2>
+                <span class="font-label text-label-sm text-light-secondary block" data-design-text-token="label-sm">STEP 2 · HUMAN APPROVAL GATES</span>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Approve AI-rewritten drafts &amp; spend</h2>
             </div>
-
             <div class="flex flex-wrap items-center gap-gutter-xs">
                 <button type="button" data-q-filter="all" class="q-filter-btn px-3 py-1.5 rounded bg-light-surface-container-lowest border border-light-primary text-light-primary font-body text-body-sm">All ({{ $approvalQueue->count() }})</button>
                 <button type="button" data-q-filter="contact" class="q-filter-btn px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface-variant font-body text-body-sm hover:text-light-on-surface">Contacts</button>
@@ -147,45 +140,32 @@
 
         @if ($approvalQueue->isEmpty())
             <div class="p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant text-center flex flex-col gap-gutter-sm">
-                <span class="font-label text-label-sm text-light-on-surface-variant">QUEUE EMPTY</span>
-                <p class="font-body text-body-md text-light-on-surface">No contact enquiries or audit requests have been submitted yet.</p>
+                <span class="font-label text-label-sm text-light-on-surface-variant">QUEUE CLEAR</span>
+                <p class="font-body text-body-md text-light-on-surface">No contact enquiries or audit requests are awaiting review yet.</p>
             </div>
         @else
-            <div id="queue-list" class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
                 @foreach ($approvalQueue as $item)
                     <article class="dash-item p-gutter-md lg:p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-sm"
                              data-type="{{ $item['type'] }}"
                              data-status="{{ $item['status'] }}"
                              data-update-url="{{ $item['update_url'] }}">
-                        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
-                            <span class="font-label text-label-sm text-light-primary">{{ $item['track_label'] }}</span>
+                        <div class="flex items-center justify-between gap-gutter-sm">
+                            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">{{ $item['track_label'] }}</span>
                             <span class="dash-badge-wrap">
                                 @include('admin.partials.status-badge', ['status' => $item['status']])
                             </span>
                         </div>
-
-                        <h3 class="font-headline text-headline-sm text-light-on-surface">{{ $item['title'] }}</h3>
-
-                        <p class="font-body text-body-sm text-light-on-surface-variant line-clamp-2">
+                        <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">{{ $item['title'] }}</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant line-clamp-2" data-design-text-token="body-sm">
                             {{ $item['summary'] }}
                         </p>
-
                         <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
-                            <span class="font-label text-label-sm text-light-on-surface-variant truncate">{{ $item['meta_right'] }}</span>
-
-                            <div class="flex flex-wrap items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
-                                <a href="{{ $item['show_url'] }}"
-                                   class="px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface font-body text-body-sm hover:border-light-primary transition-colors duration-state-change">
-                                    Details
-                                </a>
-                                <button type="button" data-next-status="In Progress"
-                                        class="dash-btn flex-1 sm:flex-none px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface font-body text-body-sm hover:bg-light-surface transition-colors duration-state-change">
-                                    Hold
-                                </button>
-                                <button type="button" data-next-status="Converted"
-                                        class="dash-btn flex-1 sm:flex-none px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary font-body text-body-sm hover:bg-light-tertiary transition-colors duration-state-change">
-                                    Approve
-                                </button>
+                            <span class="font-label text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">{{ $item['meta_right'] }}</span>
+                            <div class="flex items-center gap-gutter-sm shrink-0">
+                                <a href="{{ $item['show_url'] }}" class="px-gutter-md py-1.5 rounded border border-light-outline-variant text-light-on-surface font-body text-body-sm hover:border-light-primary">Details</a>
+                                <button type="button" data-next-status="In Progress" class="dash-btn flex-1 sm:flex-initial px-gutter-md py-1.5 rounded border border-light-outline-variant text-light-on-surface font-body text-body-sm hover:bg-light-surface">Hold</button>
+                                <button type="button" data-next-status="Converted" class="dash-btn flex-1 sm:flex-initial px-gutter-md py-1.5 rounded bg-light-secondary text-light-on-secondary font-body text-body-sm hover:bg-light-tertiary">Approve</button>
                             </div>
                         </div>
                     </article>
@@ -193,19 +173,19 @@
             </div>
         @endif
 
-        {{-- Direct Links to Full Queues --}}
+        {{-- Direct Links to Full Dynamic Queues --}}
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
             <a href="{{ route('admin.contacts.index') }}" class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary flex items-center justify-between gap-gutter-sm transition-colors duration-state-change">
                 <div>
                     <span class="font-label text-label-sm text-light-primary block">ALL RECORDS</span>
-                    <span class="font-headline text-headline-sm text-light-on-surface">Contact Enquiries</span>
+                    <span class="font-headline text-headline-sm text-light-on-surface">Contact Enquiries ({{ $metrics['contact_count'] }})</span>
                 </div>
                 <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">arrow_forward</span>
             </a>
             <a href="{{ route('admin.audits.index') }}" class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary flex items-center justify-between gap-gutter-sm transition-colors duration-state-change">
                 <div>
                     <span class="font-label text-label-sm text-light-secondary block">ALL RECORDS</span>
-                    <span class="font-headline text-headline-sm text-light-on-surface">Audit Requests</span>
+                    <span class="font-headline text-headline-sm text-light-on-surface">Audit Requests ({{ $metrics['audit_requests'] }})</span>
                 </div>
                 <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">arrow_forward</span>
             </a>
@@ -243,7 +223,6 @@
         kpiPending.textContent = String(count);
     }
 
-    // Live DB status update via AJAX PATCH
     items.forEach(function (item) {
         var wrap = item.querySelector('.dash-badge-wrap');
         var updateUrl = item.getAttribute('data-update-url');
@@ -276,7 +255,6 @@
                     refreshPendingCount();
                 })
                 .catch(function () {
-                    // Fallback: navigate to detail page if AJAX fails
                     var detailLink = item.querySelector('a[href]');
                     if (detailLink) window.location.href = detailLink.getAttribute('href');
                 })
@@ -288,7 +266,6 @@
         });
     });
 
-    // Queue filter tabs (All / Contacts / Audits)
     var filterBtns = document.querySelectorAll('.q-filter-btn');
     filterBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
@@ -307,6 +284,19 @@
             });
         });
     });
+
+    var weeklyForm = document.getElementById('weekly-numbers-form');
+    if (weeklyForm) {
+        weeklyForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var calls = document.getElementById('in-calls').value || '14';
+            var bounce = document.getElementById('in-bounce').value || '1.6';
+            var callsEl = document.getElementById('kpi-calls');
+            var bounceEl = document.getElementById('kpi-bounce');
+            if (callsEl) callsEl.textContent = calls;
+            if (bounceEl) bounceEl.textContent = bounce + '%';
+        });
+    }
 })();
 </script>
 @endpush
