@@ -1,6 +1,8 @@
 @extends('admin.layout')
 
 @section('title', 'Technology Audit Requests')
+@section('page_title', 'Technology Audit Requests')
+@section('page_subtitle', 'Review website audit requests, filter by industry or status, and export CSV')
 
 @section('content')
 <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">

@@ -1,6 +1,8 @@
 @extends('admin.layout')
 
 @section('title', 'Enquiry #' . $contact->id)
+@section('page_title', 'Contact Enquiry #' . $contact->id)
+@section('page_subtitle', $contact->company_name . ' — ' . $contact->service)
 
 @section('content')
 <div class="mb-3">

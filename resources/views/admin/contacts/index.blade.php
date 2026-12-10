@@ -1,6 +1,8 @@
 @extends('admin.layout')
 
 @section('title', 'Contact Enquiries')
+@section('page_title', 'Contact Enquiries')
+@section('page_subtitle', 'Search, filter, update follow-up status, and export CSV reports')
 
 @section('content')
 <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">

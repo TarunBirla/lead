@@ -198,8 +198,13 @@ class NexteckWebsiteTest extends TestCase
 
         $this->actingAs($admin)->get('/admin/dashboard')
             ->assertOk()
+            ->assertSee('Lead Pipeline Breakdown')
+            ->assertSee('Contact Enquiries')
             ->assertSee('Emma Green')
             ->assertSee('Hughes Logistics');
+
+        $this->actingAs($admin)->get('/admin/contacts')->assertOk()->assertSee('Emma Green');
+        $this->actingAs($admin)->get('/admin/audit-requests')->assertOk()->assertSee('Hughes Logistics');
 
         $this->actingAs($admin)->patch("/admin/contacts/{$contact->id}", [
             'status' => 'In Progress',

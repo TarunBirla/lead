@@ -1,6 +1,8 @@
 @extends('admin.layout')
 
 @section('title', 'Audit Request #' . $auditRequest->id)
+@section('page_title', 'Audit Request #' . $auditRequest->id)
+@section('page_subtitle', $auditRequest->company_name . ' — ' . $auditRequest->industry)
 
 @section('content')
 <div class="mb-3">
